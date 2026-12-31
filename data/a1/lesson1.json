@@ -1,64 +1,274 @@
 {
   "id": "lesson1",
-  "title": "درس ۱: سلام و احوال‌پرسی",
+  "title": "درس ۱: ضمایر فاعلی و افعال To Be",
+  "level": "A1 - Elementary",
   "vocabulary": [
     {
-      "en": "Hello",
-      "fa": "سلام",
-      "image": "",
-      "emoji": "👋",
+      "en": "Man",
+      "fa": "مرد",
+      "pron": "مَن",
+      "emoji": "👨",
       "examples": [
-        { "en": "Hello, my name is Ali.", "fa": "سلام، اسم من علی است." },
-        { "en": "Hello! How are you?", "fa": "سلام! حال شما چطور است؟" }
+        { "en": "He is a man.", "fa": "او یک مرد است." },
+        { "en": "The man is happy.", "fa": "آن مرد خوشحال است." }
       ]
     },
     {
-      "en": "Goodbye",
-      "fa": "خداحافظ",
-      "image": "",
-      "emoji": "👋",
+      "en": "Woman",
+      "fa": "زن",
+      "pron": "وومِن",
+      "emoji": "👩",
       "examples": [
-        { "en": "Goodbye, see you tomorrow.", "fa": "خداحافظ، فردا می‌بینمت." },
-        { "en": "Goodbye, my friend.", "fa": "خداحافظ دوستم." }
+        { "en": "She is a woman.", "fa": "او یک زن است." },
+        { "en": "The woman is kind.", "fa": "آن زن مهربان است." }
+      ]
+    },
+    {
+      "en": "Boy",
+      "fa": "پسر",
+      "pron": "بوی",
+      "emoji": "👦",
+      "examples": [
+        { "en": "He is a boy.", "fa": "او یک پسر است." },
+        { "en": "The boy is young.", "fa": "آن پسر جوان است." }
+      ]
+    },
+    {
+      "en": "Girl",
+      "fa": "دختر",
+      "pron": "گِرل",
+      "emoji": "👧",
+      "examples": [
+        { "en": "She is a girl.", "fa": "او یک دختر است." },
+        { "en": "The girl is happy.", "fa": "آن دختر خوشحال است." }
+      ]
+    },
+    {
+      "en": "Family",
+      "fa": "خانواده",
+      "pron": "فَمِلی",
+      "emoji": "👨‍👩‍👧‍👦",
+      "examples": [
+        { "en": "My family is happy.", "fa": "خانواده من خوشحال است." },
+        { "en": "We are a family.", "fa": "ما یک خانواده هستیم." }
+      ]
+    },
+    {
+      "en": "Happy",
+      "fa": "خوشحال",
+      "pron": "هَپی",
+      "emoji": "😊",
+      "examples": [
+        { "en": "I am happy.", "fa": "من خوشحالم." },
+        { "en": "She is happy.", "fa": "او خوشحال است." }
+      ]
+    },
+    {
+      "en": "Sad",
+      "fa": "ناراحت",
+      "pron": "سَد",
+      "emoji": "😢",
+      "examples": [
+        { "en": "He is sad.", "fa": "او ناراحت است." },
+        { "en": "I am sad.", "fa": "من ناراحتم." }
+      ]
+    },
+    {
+      "en": "Kind",
+      "fa": "مهربان",
+      "pron": "کایند",
+      "emoji": "🤝",
+      "examples": [
+        { "en": "You are kind.", "fa": "تو مهربانی." },
+        { "en": "She is kind.", "fa": "او مهربان است." }
+      ]
+    },
+    {
+      "en": "Young",
+      "fa": "جوان",
+      "pron": "یانگ",
+      "emoji": "🧑",
+      "examples": [
+        { "en": "He is young.", "fa": "او جوان است." },
+        { "en": "I am young.", "fa": "من جوان هستم." }
+      ]
+    },
+    {
+      "en": "Tired",
+      "fa": "خسته",
+      "pron": "تایِرد",
+      "emoji": "😫",
+      "examples": [
+        { "en": "I am tired.", "fa": "من خسته‌ام." },
+        { "en": "They are tired.", "fa": "آن‌ها خسته هستند." }
+      ]
+    },
+    {
+      "en": "House",
+      "fa": "خانه",
+      "pron": "هاوس",
+      "emoji": "🏠",
+      "examples": [
+        { "en": "This is my house.", "fa": "این خانه من است." },
+        { "en": "My house is big.", "fa": "خانه من بزرگ است." }
+      ]
+    },
+    {
+      "en": "School",
+      "fa": "مدرسه",
+      "pron": "اِسکول",
+      "emoji": "🏫",
+      "examples": [
+        { "en": "This is a school.", "fa": "این یک مدرسه است." },
+        { "en": "The school is big.", "fa": "مدرسه بزرگ است." }
+      ]
+    },
+    {
+      "en": "Book",
+      "fa": "کتاب",
+      "pron": "بوک",
+      "emoji": "📖",
+      "examples": [
+        { "en": "This is my book.", "fa": "این کتاب من است." },
+        { "en": "The book is new.", "fa": "کتاب جدید است." }
+      ]
+    },
+    {
+      "en": "Car",
+      "fa": "ماشین",
+      "pron": "کار",
+      "emoji": "🚗",
+      "examples": [
+        { "en": "This is my car.", "fa": "این ماشین من است." },
+        { "en": "The car is big.", "fa": "ماشین بزرگ است." }
+      ]
+    },
+    {
+      "en": "Cat",
+      "fa": "گربه",
+      "pron": "کَت",
+      "emoji": "🐱",
+      "examples": [
+        { "en": "It is a cat.", "fa": "آن یک گربه است." },
+        { "en": "The cat is small.", "fa": "گربه کوچک است." }
+      ]
+    },
+    {
+      "en": "Dog",
+      "fa": "سگ",
+      "pron": "داگ",
+      "emoji": "🐶",
+      "examples": [
+        { "en": "It is a dog.", "fa": "آن یک سگ است." },
+        { "en": "The dog is happy.", "fa": "سگ خوشحال است." }
+      ]
+    },
+    {
+      "en": "Apple",
+      "fa": "سیب",
+      "pron": "اَپِل",
+      "emoji": "🍎",
+      "examples": [
+        { "en": "It is an apple.", "fa": "آن یک سیب است." },
+        { "en": "The apple is red.", "fa": "سیب قرمز است." }
+      ]
+    },
+    {
+      "en": "Water",
+      "fa": "آب",
+      "pron": "واتِر",
+      "emoji": "💧",
+      "examples": [
+        { "en": "This is water.", "fa": "این آب است." },
+        { "en": "The water is cold.", "fa": "آب سرد است." }
+      ]
+    },
+    {
+      "en": "Flower",
+      "fa": "گل",
+      "pron": "فلاوِر",
+      "emoji": "🌸",
+      "examples": [
+        { "en": "This is a flower.", "fa": "این یک گل است." },
+        { "en": "The flower is beautiful.", "fa": "گل زیبا است." }
+      ]
+    },
+    {
+      "en": "Tree",
+      "fa": "درخت",
+      "pron": "تری",
+      "emoji": "🌳",
+      "examples": [
+        { "en": "This is a tree.", "fa": "این یک درخت است." },
+        { "en": "The tree is big.", "fa": "درخت بزرگ است." }
       ]
     }
   ],
   "grammar": {
-    "title": "فعل to be",
-    "text": "در انگلیسی برای معرفی خود از am/is/are استفاده می‌کنیم.",
-    "videoText": "در این درس یاد می‌گیری چطور خودت را معرفی کنی.",
-    "readFa": false,
+    "title": "ضمایر فاعلی و افعال To Be",
+    "text": "ضمیر فاعلی به جای اسم می‌نشیند: I (من)، You (تو/شما)، He (او مذکر)، She (او مونث)، It (آن)، We (ما)، They (آن‌ها).\n\nفعل To Be سه شکل دارد:\nAm → با I\nIs → با He, She, It\nAre → با You, We, They\n\nجمله مثبت: I am happy. (من خوشحالم)\nجمله منفی: I am not happy. (من خوشحال نیستم)\nجمله سؤالی: Are you happy? (آیا خوشحالی؟)",
+    "readFa": true,
     "exerciseReorder": [
-      { "correct": "I am a student.", "words": ["a", "I", "student", "am"] }
+      { "correct": "He is a man.", "words": ["man", "He", "a", "is"] },
+      { "correct": "They are tired.", "words": ["tired", "are", "They"] },
+      { "correct": "She is kind.", "words": ["kind", "is", "She"] }
     ],
     "exerciseFill": [
-      { "sentence": "I ___ a teacher.", "answer": "am" }
+      { "sentence": "I ___ happy.", "answer": "am" },
+      { "sentence": "She ___ kind.", "answer": "is" },
+      { "sentence": "They ___ tired.", "answer": "are" }
     ]
   },
   "conversation": {
-    "title": "احوال‌پرسی",
+    "title": "Meeting a New Friend",
     "lines": [
-      { "speaker": "A", "en": "Hello! How are you?", "fa": "سلام! حال شما چطور است؟" },
-      { "speaker": "B", "en": "I am fine, thank you.", "fa": "من خوبم، ممنون." }
+      { "speaker": "Ali", "en": "Hello! I am Ali.", "fa": "سلام! من علی هستم." },
+      { "speaker": "Sara", "en": "Hi! I am Sara.", "fa": "سلام! من سارا هستم." },
+      { "speaker": "Ali", "en": "Are you happy?", "fa": "آیا خوشحالی؟" },
+      { "speaker": "Sara", "en": "Yes, I am.", "fa": "بله، خوشحالم." },
+      { "speaker": "Ali", "en": "Is your family happy?", "fa": "آیا خانواده‌ات خوشحال هستند؟" },
+      { "speaker": "Sara", "en": "Yes, they are.", "fa": "بله، آن‌ها خوشحال هستند." },
+      { "speaker": "Ali", "en": "You are very kind!", "fa": "تو خیلی مهربانی!" },
+      { "speaker": "Sara", "en": "Thank you!", "fa": "ممنون!" }
     ]
   },
   "speaking": [
-    { "en": "Hello", "fa": "سلام" }
+    { "en": "I am happy.", "fa": "من خوشحالم." },
+    { "en": "He is a man.", "fa": "او یک مرد است." },
+    { "en": "They are tired.", "fa": "آن‌ها خسته هستند." },
+    { "en": "Are you happy?", "fa": "آیا خوشحالی؟" }
   ],
   "listening": [
     {
       "type": "choice",
-      "audioText": "Goodbye",
-      "options": ["Hello", "Goodbye", "Thank you"],
-      "answer": "Goodbye"
+      "audioText": "She is kind.",
+      "options": ["She is kind.", "He is young.", "They are tired."],
+      "answer": "She is kind."
+    },
+    {
+      "type": "choice",
+      "audioText": "I am happy.",
+      "options": ["I am sad.", "I am happy.", "We are happy."],
+      "answer": "I am happy."
     }
   ],
   "story": {
-    "title": "My First Day",
-    "text": "Hello! My name is Sara. I am a student.",
-    "translation": "سلام! اسم من سارا است. من یک دانش‌آموز هستم.",
+    "title": "My Happy Family",
+    "text": "I am Ali. This is my family. My father is a man. He is kind. My mother is a woman. She is happy. I am a boy. I am young. We are a happy family.",
+    "translation": "من علی هستم. این خانواده من است. پدر من یک مرد است. او مهربان است. مادر من یک زن است. او خوشحال است. من یک پسر هستم. من جوان هستم. ما یک خانواده خوشحال هستیم.",
     "newWords": [
-      { "en": "student", "fa": "دانش‌آموز" }
+      { "en": "father", "fa": "پدر" },
+      { "en": "mother", "fa": "مادر" }
     ]
-  }
+  },
+  "quiz": [
+    { "question": "I ___ happy.", "options": ["is", "am", "are"], "answer": "am" },
+    { "question": "She ___ kind.", "options": ["are", "am", "is"], "answer": "is" },
+    { "question": "They ___ tired.", "options": ["are", "is", "am"], "answer": "are" },
+    { "question": "He ___ a man.", "options": ["am", "are", "is"], "answer": "is" },
+    { "question": "We ___ a family.", "options": ["are", "am", "is"], "answer": "are" },
+    { "question": "کدام ضمیر برای یک دختر استفاده می‌شود؟", "options": ["He", "She", "It"], "answer": "She" },
+    { "question": "کدام جمله منفی است؟", "options": ["I am happy.", "I am not happy.", "Am I happy?"], "answer": "I am not happy." },
+    { "question": "کدام جمله سؤالی است؟", "options": ["He is young.", "She is sad.", "Are you happy?"], "answer": "Are you happy?" }
+  ]
 }
