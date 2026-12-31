@@ -2,13 +2,16 @@
   "levels": [
     {
       "id": "a1",
-      "title": "سطح A1 - مبتدی",
-      "premium": false,
+      "title": "سطح مقدماتی ۱",
+      "subtitle": "Elementary A1",
       "lessons": [
         {
           "id": "lesson1",
-          "title": "درس ۱: سلام و احوال‌پرسی",
-          "file": "data/a1/lesson1.json"
+          "title": "Lesson 1",
+          "subtitle": "ضمایر فاعلی و افعال To Be",
+          "file": "data/a1/lesson1.json",
+          "free": true,
+          "color": "#f5a623"
         }
       ]
     }
