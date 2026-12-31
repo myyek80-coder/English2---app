@@ -1,0 +1,64 @@
+{
+  "id": "lesson1",
+  "title": "درس ۱: سلام و احوال‌پرسی",
+  "vocabulary": [
+    {
+      "en": "Hello",
+      "fa": "سلام",
+      "image": "",
+      "emoji": "👋",
+      "examples": [
+        { "en": "Hello, my name is Ali.", "fa": "سلام، اسم من علی است." },
+        { "en": "Hello! How are you?", "fa": "سلام! حال شما چطور است؟" }
+      ]
+    },
+    {
+      "en": "Goodbye",
+      "fa": "خداحافظ",
+      "image": "",
+      "emoji": "👋",
+      "examples": [
+        { "en": "Goodbye, see you tomorrow.", "fa": "خداحافظ، فردا می‌بینمت." },
+        { "en": "Goodbye, my friend.", "fa": "خداحافظ دوستم." }
+      ]
+    }
+  ],
+  "grammar": {
+    "title": "فعل to be",
+    "text": "در انگلیسی برای معرفی خود از am/is/are استفاده می‌کنیم.",
+    "videoText": "در این درس یاد می‌گیری چطور خودت را معرفی کنی.",
+    "readFa": false,
+    "exerciseReorder": [
+      { "correct": "I am a student.", "words": ["a", "I", "student", "am"] }
+    ],
+    "exerciseFill": [
+      { "sentence": "I ___ a teacher.", "answer": "am" }
+    ]
+  },
+  "conversation": {
+    "title": "احوال‌پرسی",
+    "lines": [
+      { "speaker": "A", "en": "Hello! How are you?", "fa": "سلام! حال شما چطور است؟" },
+      { "speaker": "B", "en": "I am fine, thank you.", "fa": "من خوبم، ممنون." }
+    ]
+  },
+  "speaking": [
+    { "en": "Hello", "fa": "سلام" }
+  ],
+  "listening": [
+    {
+      "type": "choice",
+      "audioText": "Goodbye",
+      "options": ["Hello", "Goodbye", "Thank you"],
+      "answer": "Goodbye"
+    }
+  ],
+  "story": {
+    "title": "My First Day",
+    "text": "Hello! My name is Sara. I am a student.",
+    "translation": "سلام! اسم من سارا است. من یک دانش‌آموز هستم.",
+    "newWords": [
+      { "en": "student", "fa": "دانش‌آموز" }
+    ]
+  }
+}
