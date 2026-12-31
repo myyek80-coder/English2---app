@@ -1,3 +1,4 @@
+let currentLevel = null;
 let currentLesson = null;
 let currentVocabIndex = 0;
 
@@ -9,18 +10,28 @@ async function loadIndex() {
 
 function renderHome(levels) {
   const app = document.getElementById('app');
-  app.innerHTML = `<h1>آموزش انگلیسی</h1>`;
+  app.innerHTML = `<div class="header">آموزش انگلیسی</div>`;
+
   levels.forEach(level => {
-    const card = document.createElement('div');
-    card.className = 'card';
-    card.innerHTML = `<h2>${level.title}</h2>`;
-    level.lessons.forEach(lesson => {
-      const btn = document.createElement('button');
-      btn.textContent = lesson.title;
-      btn.onclick = () => loadLesson(lesson.file);
-      card.appendChild(btn);
+    const titleBar = document.createElement('div');
+    titleBar.style.cssText = 'padding:14px 16px; color:#4f5bd5; font-weight:bold; background:white; border-bottom:2px solid #eef2ff;';
+    titleBar.textContent = level.title;
+    app.appendChild(titleBar);
+
+    level.lessons.forEach((lesson, idx) => {
+      const row = document.createElement('div');
+      row.className = 'lesson-row';
+      row.innerHTML = `
+        <div class="lesson-hex" style="background:${lesson.color || '#f5a623'}">${idx + 1}</div>
+        <div class="lesson-info">
+          <div class="lesson-title-en">${lesson.title}</div>
+          <div class="lesson-title-fa">${lesson.subtitle || ''}</div>
+        </div>
+        ${lesson.free ? '<span class="badge-free">رایگان</span>' : ''}
+      `;
+      row.onclick = () => loadLesson(lesson.file);
+      app.appendChild(row);
     });
-    app.appendChild(card);
   });
 }
 
@@ -34,70 +45,90 @@ async function loadLesson(file) {
 function renderLessonMenu() {
   const app = document.getElementById('app');
   app.innerHTML = `
-    <h1>${currentLesson.title}</h1>
-    <div class="nav">
-      <button onclick="showSection('vocab')">لغات</button>
-      <button onclick="showSection('grammar')">گرامر</button>
-      <button onclick="showSection('conversation')">مکالمه</button>
-      <button onclick="showSection('speaking')">گفتار</button>
-      <button onclick="showSection('listening')">شنیدار</button>
-      <button onclick="showSection('story')">داستان</button>
+    <div class="header">${currentLesson.title}</div>
+    <div class="section-card" onclick="showSection('vocab')">
+      <div><h2>Vocabulary</h2><p>لغات</p></div>
+      <span class="section-time">5' ⏱</span>
     </div>
-    <div id="content"></div>
-    <button class="secondary" onclick="loadIndex()">⬅️ بازگشت به خانه</button>
+    <div class="section-card" onclick="showSection('grammar')">
+      <div><h2>Grammar</h2><p>گرامر</p></div>
+      <span class="section-time">12' ⏱</span>
+    </div>
+    <div class="section-card" onclick="showSection('conversation')">
+      <div><h2>Conversation</h2><p>مکالمه</p></div>
+      <span class="section-time">2' ⏱</span>
+    </div>
+    <div class="section-card" onclick="showSection('speaking')">
+      <div><h2>Speaking</h2><p>گفتار</p></div>
+      <span class="section-time">2' ⏱</span>
+    </div>
+    <div class="section-card" onclick="showSection('listening')">
+      <div><h2>Listening</h2><p>شنیدار</p></div>
+      <span class="section-time">2' ⏱</span>
+    </div>
+    <div class="section-card" onclick="showSection('story')">
+      <div><h2>Story</h2><p>داستان</p></div>
+      <span class="section-time">3' ⏱</span>
+    </div>
+    <div class="btn-bar">
+      <button class="btn-secondary" onclick="loadIndex()">⬅️ بازگشت</button>
+    </div>
   `;
-  showSection('vocab');
 }
 
 function showSection(section) {
-  const content = document.getElementById('content');
-  content.innerHTML = '';
-  if (section === 'vocab') renderVocab(content);
-  else if (section === 'grammar') renderGrammar(content);
-  else if (section === 'conversation') renderConversation(content);
-  else if (section === 'speaking') renderSpeaking(content);
-  else if (section === 'listening') renderListening(content);
-  else if (section === 'story') renderStory(content);
+  const app = document.getElementById('app');
+  if (section === 'vocab') renderVocab(app);
+  else if (section === 'grammar') renderGrammar(app);
+  else if (section === 'conversation') renderConversation(app);
+  else if (section === 'speaking') renderSpeaking(app);
+  else if (section === 'listening') renderListening(app);
+  else if (section === 'story') renderStory(app);
 }
 
+// ===== بخش لغات (اسلایدر) =====
 function renderVocab(container) {
   const word = currentLesson.vocabulary[currentVocabIndex];
-  const card = document.createElement('div');
-  card.className = 'card';
-  card.innerHTML = `
-    <div class="progress">لغت ${currentVocabIndex + 1} از ${currentLesson.vocabulary.length}</div>
-    ${word.image ? `<img src="${word.image}" style="width:100%; border-radius:12px;">` : `<div class="emoji">${word.emoji || '📘'}</div>`}
-    <div class="word-en" onclick="speak('${word.en}', 'en-US')">${word.en} 🔊</div>
-    <div class="word-fa">${word.fa}</div>
+  container.innerHTML = `
+    <div class="header">Vocabulary</div>
+    <div class="progress-top">
+      <span>لغت ${currentVocabIndex + 1} از ${currentLesson.vocabulary.length}</span>
+      <span onclick="renderLessonMenu()" style="cursor:pointer;">✖</span>
+    </div>
+    <div class="word-container">
+      <div class="word-img">${word.emoji || '📘'}</div>
+      <div class="word-en" onclick="speak('${word.en}', 'en-US')">${word.en} 🔊</div>
+      ${word.pron ? `<div class="word-pron">${word.pron}</div>` : ''}
+      <div class="word-fa">${word.fa}</div>
+      ${word.examples.map(ex => `
+        <div class="example-box" onclick="speak('${ex.en}', 'en-US')">
+          <div class="en">${ex.en} 🔊</div>
+          <div class="fa">${ex.fa}</div>
+        </div>
+      `).join('')}
+    </div>
+    <div class="btn-bar">
+      <button class="btn-secondary" ${currentVocabIndex === 0 ? 'disabled' : ''} onclick="prevVocab()">⬅️ قبلی</button>
+      <button ${currentVocabIndex === currentLesson.vocabulary.length - 1 ? 'disabled' : ''} onclick="nextVocab()">بعدی ➡️</button>
+    </div>
   `;
-  word.examples.forEach(ex => {
-    const exDiv = document.createElement('div');
-    exDiv.className = 'example';
-    exDiv.innerHTML = `
-      <div class="example-en" onclick="speak('${ex.en}', 'en-US')">${ex.en} 🔊</div>
-      <div class="example-fa">${ex.fa}</div>
-    `;
-    card.appendChild(exDiv);
-  });
-  const nav = document.createElement('div');
-  nav.className = 'nav';
-  if (currentVocabIndex > 0) {
-    const prev = document.createElement('button');
-    prev.className = 'secondary';
-    prev.textContent = '⬅️ قبلی';
-    prev.onclick = () => { currentVocabIndex--; showSection('vocab'); };
-    nav.appendChild(prev);
-  }
-  if (currentVocabIndex < currentLesson.vocabulary.length - 1) {
-    const next = document.createElement('button');
-    next.textContent = 'بعدی ➡️';
-    next.onclick = () => { currentVocabIndex++; showSection('vocab'); };
-    nav.appendChild(next);
-  }
-  card.appendChild(nav);
-  container.appendChild(card);
 }
 
+function prevVocab() {
+  if (currentVocabIndex > 0) {
+    currentVocabIndex--;
+    renderVocab(document.getElementById('app'));
+  }
+}
+
+function nextVocab() {
+  if (currentVocabIndex < currentLesson.vocabulary.length - 1) {
+    currentVocabIndex++;
+    renderVocab(document.getElementById('app'));
+  }
+}
+
+// ===== تلفظ =====
 function speak(text, lang) {
   if (!window.speechSynthesis) return;
   speechSynthesis.cancel();
@@ -107,87 +138,28 @@ function speak(text, lang) {
   speechSynthesis.speak(utter);
 }
 
+// ===== بخش‌های دیگر (فعلاً همان‌ها) =====
 function renderGrammar(container) {
   const g = currentLesson.grammar;
-  const card = document.createElement('div');
-  card.className = 'card';
-  card.innerHTML = `<h2>${g.title}</h2><p>${g.text}</p>`;
-  const btn = document.createElement('button');
-  btn.textContent = '🔊 شنیدن توضیح';
-  btn.onclick = () => speak(g.text, 'fa-IR');
-  card.appendChild(btn);
-  container.appendChild(card);
+  container.innerHTML = `<div class="header">Grammar</div><div class="word-container"><h2>${g.title}</h2><p>${g.text}</p><button onclick="speak(\`${g.text}\`, 'fa-IR')">🔊 شنیدن</button></div><div class="btn-bar"><button class="btn-secondary" onclick="renderLessonMenu()">⬅️ بازگشت</button></div>`;
 }
 
 function renderConversation(container) {
   const c = currentLesson.conversation;
-  const card = document.createElement('div');
-  card.className = 'card';
-  card.innerHTML = `<h2>${c.title}</h2>`;
-  c.lines.forEach(line => {
-    const div = document.createElement('div');
-    div.className = 'example';
-    div.innerHTML = `<div class="example-en" onclick="speak('${line.en}', 'en-US')"><b>${line.speaker}:</b> ${line.en} 🔊</div><div class="example-fa">${line.fa}</div>`;
-    card.appendChild(div);
-  });
-  container.appendChild(card);
+  container.innerHTML = `<div class="header">Conversation</div><div class="word-container"><h2>${c.title}</h2>${c.lines.map(l => `<div class="example-box" onclick="speak('${l.en}','en-US')"><div class="en"><b>${l.speaker}:</b> ${l.en} 🔊</div><div class="fa">${l.fa}</div></div>`).join('')}</div><div class="btn-bar"><button class="btn-secondary" onclick="renderLessonMenu()">⬅️ بازگشت</button></div>`;
 }
 
 function renderSpeaking(container) {
-  const card = document.createElement('div');
-  card.className = 'card';
-  card.innerHTML = `<h2>گفتار</h2>`;
-  currentLesson.speaking.forEach(s => {
-    const btn = document.createElement('button');
-    btn.textContent = `${s.en} 🔊`;
-    btn.onclick = () => speak(s.en, 'en-US');
-    card.appendChild(btn);
-  });
-  container.appendChild(card);
+  container.innerHTML = `<div class="header">Speaking</div><div class="word-container"><h2>گفتار</h2>${currentLesson.speaking.map(s => `<button style="width:100%;margin:6px 0" onclick="speak('${s.en}','en-US')">${s.en} 🔊</button>`).join('')}</div><div class="btn-bar"><button class="btn-secondary" onclick="renderLessonMenu()">⬅️ بازگشت</button></div>`;
 }
 
 function renderListening(container) {
-  const card = document.createElement('div');
-  card.className = 'card';
-  card.innerHTML = `<h2>شنیدار</h2>`;
-  currentLesson.listening.forEach(item => {
-    const div = document.createElement('div');
-    div.className = 'example';
-    const audioBtn = document.createElement('button');
-    audioBtn.textContent = '🔊 شنیدن';
-    audioBtn.onclick = () => speak(item.audioText, 'en-US');
-    div.appendChild(audioBtn);
-    if (item.options) {
-      item.options.forEach(opt => {
-        const btn = document.createElement('button');
-        btn.className = 'option';
-        btn.textContent = opt;
-        btn.onclick = () => {
-          if (opt === item.answer) btn.classList.add('correct');
-          else btn.classList.add('wrong');
-        };
-        div.appendChild(btn);
-      });
-    }
-    card.appendChild(div);
-  });
-  container.appendChild(card);
+  container.innerHTML = `<div class="header">Listening</div><div class="word-container"><h2>شنیدار</h2>${currentLesson.listening.map(item => `<div class="example-box"><button onclick="speak('${item.audioText}','en-US')">🔊 شنیدن</button></div>`).join('')}</div><div class="btn-bar"><button class="btn-secondary" onclick="renderLessonMenu()">⬅️ بازگشت</button></div>`;
 }
 
 function renderStory(container) {
   const s = currentLesson.story;
-  const card = document.createElement('div');
-  card.className = 'card';
-  card.innerHTML = `<h2>${s.title}</h2><div class="example-en" onclick="speak(\`${s.text}\`, 'en-US')">${s.text} 🔊</div><div class="example-fa">${s.translation}</div>`;
-  if (s.newWords) {
-    s.newWords.forEach(w => {
-      const div = document.createElement('div');
-      div.className = 'example';
-      div.innerHTML = `<div class="example-en" onclick="speak('${w.en}', 'en-US')">${w.en} 🔊</div><div class="example-fa">${w.fa}</div>`;
-      card.appendChild(div);
-    });
-  }
-  container.appendChild(card);
+  container.innerHTML = `<div class="header">Story</div><div class="word-container"><h2>${s.title}</h2><div class="example-box" onclick="speak(\`${s.text}\`,'en-US')"><div class="en">${s.text} 🔊</div><div class="fa">${s.translation}</div></div></div><div class="btn-bar"><button class="btn-secondary" onclick="renderLessonMenu()">⬅️ بازگشت</button></div>`;
 }
 
 loadIndex();
