@@ -1,19 +1,64 @@
+
 {
   "levels": [
+    {
+      "id": "pre-a1",
+      "title": "سطح صفر مطلق",
+      "subtitle": "Pre-A1",
+      "description": "آموزش الفبا و مقدمات زبان انگلیسی",
+      "order": 0,
+      "lessons": []
+    },
     {
       "id": "a1",
       "title": "سطح مقدماتی ۱",
       "subtitle": "Elementary A1",
+      "description": "آموزش پایه زبان انگلیسی",
+      "order": 1,
       "lessons": [
         {
           "id": "lesson1",
-          "title": "Lesson 1",
+          "title": "درس اول",
           "subtitle": "ضمایر فاعلی و افعال To Be",
           "file": "data/a1/lesson1.json",
           "free": true,
-          "color": "#f5a623"
+          "order": 1,
+          "color": "#f5a623",
+          "duration": 30
         }
       ]
+    },
+    {
+      "id": "a2",
+      "title": "سطح مقدماتی ۲",
+      "subtitle": "Elementary A2",
+      "description": "توسعه مهارت‌های پایه زبان انگلیسی",
+      "order": 2,
+      "lessons": []
+    },
+    {
+      "id": "b1",
+      "title": "سطح متوسط ۱",
+      "subtitle": "Intermediate B1",
+      "description": "تقویت مکالمه و گرامر",
+      "order": 3,
+      "lessons": []
+    },
+    {
+      "id": "b2",
+      "title": "سطح متوسط ۲",
+      "subtitle": "Upper Intermediate B2",
+      "description": "توسعه مهارت‌های پیشرفته‌تر",
+      "order": 4,
+      "lessons": []
+    },
+    {
+      "id": "c1",
+      "title": "سطح پیشرفته",
+      "subtitle": "Advanced C1",
+      "description": "تسلط پیشرفته بر زبان انگلیسی",
+      "order": 5,
+      "lessons": []
     }
   ]
 }
