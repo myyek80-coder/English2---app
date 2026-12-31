@@ -1,17 +1,48 @@
-* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* =========================
+   1. تنظیمات اصلی
+========================= */
+
+:root {
+  --primary: #4f5bd5;
+  --primary-light: #eef2ff;
+  --background: #f8f9fa;
+  --surface: #ffffff;
+  --text: #333333;
+  --muted: #888888;
+  --border: #eeeeee;
+  --accent: #f5a623;
+
+  --radius: 16px;
+  --shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   font-family: sans-serif;
-  background: #f8f9fa;
+  background: var(--background);
   min-height: 100vh;
-  padding: 0 0 80px 0;
-  color: #333;
+  padding-bottom: 80px;
+  color: var(--text);
   direction: rtl;
+  line-height: 1.6;
 }
 
-/* هدر بالای اپ */
+/* =========================
+   2. هدر سایت
+========================= */
+
 .header {
-  background: #4f5bd5;
+  background: var(--primary);
   color: white;
   padding: 16px;
   text-align: center;
@@ -19,27 +50,38 @@ body {
   font-weight: bold;
   position: sticky;
   top: 0;
-  z-index: 10;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
 #app {
-  max-width: 500px;
+  width: 100%;
+  max-width: 600px;
   margin: 0 auto;
 }
 
-/* کارت‌های لیست دروس */
+/* =========================
+   3. کارت‌های درس
+========================= */
+
 .lesson-row {
   display: flex;
   align-items: center;
-  background: white;
+  background: var(--surface);
   padding: 14px 16px;
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid var(--border);
   cursor: pointer;
+  transition: background 0.2s;
 }
+
+.lesson-row:hover {
+  background: #f5f6ff;
+}
+
 .lesson-hex {
   width: 54px;
   height: 54px;
-  background: #f5a623;
+  background: var(--accent);
   color: white;
   font-weight: bold;
   font-size: 1.2rem;
@@ -50,48 +92,90 @@ body {
   margin-left: 14px;
   flex-shrink: 0;
 }
-.lesson-info { flex: 1; }
-.lesson-title-en { color: #888; font-size: 0.85rem; }
-.lesson-title-fa { font-weight: bold; font-size: 1rem; margin-top: 2px; }
+
+.lesson-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.lesson-title-en {
+  color: var(--muted);
+  font-size: 0.85rem;
+  direction: ltr;
+  text-align: right;
+}
+
+.lesson-title-fa {
+  font-weight: bold;
+  font-size: 1rem;
+  margin-top: 2px;
+}
+
 .badge-free {
-  background: #eef2ff;
-  color: #4f5bd5;
+  background: var(--primary-light);
+  color: var(--primary);
   font-size: 0.75rem;
   padding: 4px 8px;
   border-radius: 8px;
+  white-space: nowrap;
 }
 
-/* کارت‌های بخش‌ها داخل درس */
+/* =========================
+   4. کارت‌های بخش آموزشی
+========================= */
+
 .section-card {
-  background: white;
-  border-radius: 16px;
+  background: var(--surface);
+  border-radius: var(--radius);
   margin: 12px 16px;
   padding: 18px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  box-shadow: var(--shadow);
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 12px;
   cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
-.section-card h2 { font-size: 1.1rem; color: #222; }
-.section-card p { font-size: 0.85rem; color: #888; margin-top: 4px; }
+
+.section-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.09);
+}
+
+.section-card h2 {
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.section-card p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
 .section-time {
   font-size: 0.8rem;
   color: #666;
   background: #f1f3f5;
   padding: 4px 8px;
   border-radius: 8px;
+  white-space: nowrap;
 }
 
-/* بخش لغات */
+/* =========================
+   5. بخش لغات
+========================= */
+
 .word-container {
-  background: white;
+  background: var(--surface);
   margin: 16px;
-  border-radius: 16px;
+  border-radius: var(--radius);
   padding: 20px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  box-shadow: var(--shadow);
   text-align: center;
 }
+
 .word-img {
   width: 100%;
   height: 180px;
@@ -102,24 +186,71 @@ body {
   justify-content: center;
   font-size: 4rem;
   margin-bottom: 14px;
+  overflow: hidden;
 }
-.word-en { font-size: 1.8rem; font-weight: bold; color: #222; direction: ltr; }
-.word-pron { color: #888; font-size: 0.95rem; margin: 4px 0; }
-.word-fa { font-size: 1.2rem; color: #4f5bd5; font-weight: bold; margin: 8px 0; }
+
+.word-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.word-en {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #222;
+  direction: ltr;
+}
+
+.word-pron {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 4px 0;
+}
+
+.word-fa {
+  font-size: 1.2rem;
+  color: var(--primary);
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+/* =========================
+   6. جملات نمونه
+========================= */
 
 .example-box {
-  background: #f8f9fa;
+  background: var(--background);
   border-radius: 12px;
   padding: 12px;
   margin-top: 10px;
   text-align: left;
   direction: ltr;
   cursor: pointer;
+  transition: background 0.2s;
 }
-.example-box .en { color: #222; font-size: 0.95rem; }
-.example-box .fa { color: #666; font-size: 0.85rem; text-align: right; direction: rtl; margin-top: 4px; }
 
-/* دکمه‌ها */
+.example-box:hover {
+  background: var(--primary-light);
+}
+
+.example-box .en {
+  color: #222;
+  font-size: 0.95rem;
+}
+
+.example-box .fa {
+  color: #666;
+  font-size: 0.85rem;
+  text-align: right;
+  direction: rtl;
+  margin-top: 4px;
+}
+
+/* =========================
+   7. دکمه‌ها
+========================= */
+
 button {
   font-family: inherit;
   cursor: pointer;
@@ -127,18 +258,44 @@ button {
   border-radius: 12px;
   padding: 12px 16px;
   font-size: 0.95rem;
-  background: #4f5bd5;
+  background: var(--primary);
   color: white;
   transition: 0.2s;
 }
-button:active { transform: scale(0.97); }
-.btn-secondary { background: #eef2ff; color: #4f5bd5; }
+
+button:hover {
+  filter: brightness(0.95);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+button:focus-visible,
+.lesson-row:focus-visible,
+.section-card:focus-visible,
+.example-box:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.btn-secondary {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
 .btn-bar {
   display: flex;
   justify-content: space-between;
+  gap: 10px;
   padding: 0 16px;
   margin-top: 12px;
 }
+
+/* =========================
+   8. نوار پیشرفت
+========================= */
+
 .progress-top {
   display: flex;
   justify-content: space-between;
@@ -146,4 +303,49 @@ button:active { transform: scale(0.97); }
   padding: 12px 16px;
   color: #555;
   font-size: 0.9rem;
+}
+
+/* =========================
+   9. واکنش‌گرایی
+========================= */
+
+@media (min-width: 768px) {
+  #app {
+    max-width: 650px;
+  }
+
+  .word-container {
+    margin: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .lesson-row {
+    padding: 12px;
+  }
+
+  .lesson-hex {
+    width: 46px;
+    height: 46px;
+  }
+
+  .word-container {
+    margin: 12px;
+    padding: 14px;
+  }
+
+  .section-card {
+    margin: 10px 12px;
+    padding: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
 }
