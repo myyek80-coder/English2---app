@@ -1248,3 +1248,32 @@ button:active:not(:disabled) {
 .level-progress-box .progress-track {
   margin-bottom: 0;
 }
+
+/* =========================================
+   اصلاح عنوان و نام گویندگان مکالمه
+========================================= */
+
+.conversation-heading {
+  margin-bottom: 18px;
+}
+
+.conversation-title-en {
+  direction: ltr;
+  text-align: left;
+  font-size: 1.2rem;
+  margin-bottom: 3px;
+}
+
+.conversation-title-fa {
+  direction: rtl;
+  text-align: right;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* نام هر دو گوینده چپ‌چین باشد */
+.speaker-name {
+  direction: ltr;
+  text-align: left;
+  width: 100%;
+}
