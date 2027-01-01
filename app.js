@@ -553,8 +553,15 @@ function setFeedback(id, ok) {
 
 function checkReorder(index) {
   const exercise = APP.currentLesson.data.grammar.exerciseReorder[index];
+  const normalize = text => String(text || "")
+    .toLowerCase()
+    .replace(/[’‘]/g, "'")
+    .replace(/[.,!?;:]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
   const answer = (APP.exerciseAnswers[index] || []).map(i => exercise.words[i]).join(" ");
-  setFeedback(`reorder-feedback-${index}`, answer === String(exercise.correct || "").trim());
+  const correct = exercise.correct || exercise.answer;
+  setFeedback(`reorder-feedback-${index}`, normalize(answer) === normalize(correct));
 }
 
 function checkFillExercises() {
