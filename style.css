@@ -1217,3 +1217,34 @@ button:active:not(:disabled) {
 .conversation-fa.hidden {
   display: none !important;
 }
+/* =========================================
+   22. نمایش پیشرفت کاربر
+   ========================================= */
+
+.badge-completed {
+  color: var(--success);
+  background: var(--success-bg);
+  border-radius: 8px;
+  padding: 4px 9px;
+  font-size: 0.72rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.level-progress-box {
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.level-progress-text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.level-progress-box .progress-track {
+  margin-bottom: 0;
+}
