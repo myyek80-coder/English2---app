@@ -344,5 +344,111 @@
         }
       ]
     }
-  ]
+  ],
+  "conversation": {
+    "id": "conversation-lesson-1",
+    "title": "Meeting and Greeting",
+    "description": "آشنایی و احوال‌پرسی بین دو دوست",
+    "enabled": true,
+    "lines": [
+      {
+        "id": "line-01",
+        "speaker": "Ali",
+        "en": "Hello! Good morning.",
+        "fa": "سلام! صبح بخیر.",
+        "audio": ""
+      },
+      {
+        "id": "line-02",
+        "speaker": "Sara",
+        "en": "Hi! Good morning.",
+        "fa": "سلام! صبح بخیر.",
+        "audio": ""
+      },
+      {
+        "id": "line-03",
+        "speaker": "Ali",
+        "en": "What is your name?",
+        "fa": "اسمت چیست؟",
+        "audio": ""
+      },
+      {
+        "id": "line-04",
+        "speaker": "Sara",
+        "en": "My name is Sara. What is your name?",
+        "fa": "اسم من سارا است. اسم تو چیست؟",
+        "audio": ""
+      },
+      {
+        "id": "line-05",
+        "speaker": "Ali",
+        "en": "I am Ali. Nice to meet you.",
+        "fa": "من علی هستم. از آشنایی با تو خوشحالم.",
+        "audio": ""
+      },
+      {
+        "id": "line-06",
+        "speaker": "Sara",
+        "en": "Nice to meet you too.",
+        "fa": "من هم از آشنایی با تو خوشحالم.",
+        "audio": ""
+      },
+      {
+        "id": "line-07",
+        "speaker": "Ali",
+        "en": "How are you?",
+        "fa": "حالت چطور است؟",
+        "audio": ""
+      },
+      {
+        "id": "line-08",
+        "speaker": "Sara",
+        "en": "I am fine, thank you. And you?",
+        "fa": "من خوبم، ممنون. تو چطوری؟",
+        "audio": ""
+      },
+      {
+        "id": "line-09",
+        "speaker": "Ali",
+        "en": "I am fine too.",
+        "fa": "من هم خوبم.",
+        "audio": ""
+      },
+      {
+        "id": "line-10",
+        "speaker": "Sara",
+        "en": "Are you a student?",
+        "fa": "آیا تو دانش‌آموز هستی؟",
+        "audio": ""
+      },
+      {
+        "id": "line-11",
+        "speaker": "Ali",
+        "en": "Yes, I am. I am a student.",
+        "fa": "بله. من دانش‌آموز هستم.",
+        "audio": ""
+      },
+      {
+        "id": "line-12",
+        "speaker": "Sara",
+        "en": "I am a student too.",
+        "fa": "من هم دانش‌آموز هستم.",
+        "audio": ""
+      },
+      {
+        "id": "line-13",
+        "speaker": "Ali",
+        "en": "Goodbye, Sara!",
+        "fa": "خداحافظ، سارا!",
+        "audio": ""
+      },
+      {
+        "id": "line-14",
+        "speaker": "Sara",
+        "en": "Bye, Ali! See you again.",
+        "fa": "خداحافظ، علی! دوباره می‌بینمت.",
+        "audio": ""
+      }
+    ]
+  }
 }
