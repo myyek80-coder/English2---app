@@ -393,8 +393,8 @@ function renderConversation() {
     <main class="page">
       <section class="content-card">
         <div class="conversation-heading">
-          <h1 class="conversation-title-en" lang="en" dir="ltr">${escapeHTML(conversation.title || "Meeting and Greeting")}</h1>
-          <p class="conversation-title-fa">${escapeHTML(conversation.titleFa || "آشنایی و احوال‌پرسی")}</p>
+          <h1 class="conversation-title-en" lang="en" dir="ltr" style="text-align:center">${escapeHTML(conversation.title || "Meeting and Greeting")}</h1>
+<p class="conversation-title-fa" style="text-align:center">${escapeHTML(conversation.titleFa || "آشنایی و احوال‌پرسی")}</p>
         </div>
         <div class="conversation-list">
           ${lines.map((line, index) => `
