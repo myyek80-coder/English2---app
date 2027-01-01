@@ -579,4 +579,3 @@ if (APP.root) {
 } else {
   console.error("عنصر app در index.html پیدا نشد.");
 }
-document.head.insertAdjacentHTML("beforeend", "<style>.conversation-fa.hidden{display:none !important}</style>");
