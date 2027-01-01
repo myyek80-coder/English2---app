@@ -340,7 +340,7 @@ function renderGrammar() {
       <section class="content-card">
         <div class="content-icon">📝</div>
         <h1>${escapeHTML(grammar.title || "گرامر درس")}</h1>
-        <div class="grammar-text" dir="rtl">${escapeHTML(grammar.text)}</div>
+        <div class="grammar-text" dir="rtl">${renderGrammarContent(grammar)}</div>
         ${grammar.video ? `<div class="video-container"><video controls preload="metadata" src="${escapeHTML(grammar.video)}"></video></div>` : ""}
       </section>
       ${renderGrammarExercises(grammar)}
@@ -639,3 +639,16 @@ if (APP.root) {
   console.error("عنصر app در index.html پیدا نشد.");
 }
 document.head.insertAdjacentHTML("beforeend", "<style>.conversation-heading{display:block !important;width:100% !important;text-align:center !important}.conversation-heading h1,.conversation-heading p{display:block !important;width:100% !important;margin-left:auto !important;margin-right:auto !important;text-align:center !important}</style>");
+function renderGrammarContent(grammar) {
+  const format = text => escapeHTML(text).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  return getArray(grammar.content).map(item => {
+    if (item.type === "heading") return `<h3>${format(item.text)}</h3>`;
+    if (item.type === "list") return `<ul>${getArray(item.items).map(i => `<li>${format(i)}</li>`).join("")}</ul>`;
+    if (item.type === "example") return `
+      <button class="example-box" data-action="speak" data-text="${escapeHTML(item.en)}">
+        <div class="en" lang="en" dir="ltr">${escapeHTML(item.en)} 🔊</div>
+        <div class="fa">${escapeHTML(item.fa)}</div>
+      </button>`;
+    return `<p>${format(item.text)}</p>`;
+  }).join("");
+}
