@@ -1,9 +1,8 @@
 
 {
   "id": "lesson1",
-  "title": "درس ۱: سلام و احوال‌پرسی",
+  "title": "درس اول: لغات پایه انگلیسی",
   "level": "A1 - Elementary",
-
   "vocabulary": [
     {
       "en": "Hello",
@@ -12,8 +11,14 @@
       "emoji": "👋",
       "image": "",
       "examples": [
-        { "en": "Hello, Ali!", "fa": "سلام، علی!" },
-        { "en": "Hello, everyone.", "fa": "سلام به همه." }
+        {
+          "en": "Hello, I am Ali.",
+          "fa": "سلام، من علی هستم."
+        },
+        {
+          "en": "Hello, she is Sara.",
+          "fa": "سلام، او سارا است."
+        }
       ]
     },
     {
@@ -23,385 +28,321 @@
       "emoji": "😊",
       "image": "",
       "examples": [
-        { "en": "Hi, Sara!", "fa": "سلام، سارا!" },
-        { "en": "Hi, my friend.", "fa": "سلام، دوست من." }
+        {
+          "en": "Hi, I am a student.",
+          "fa": "سلام، من دانش‌آموز هستم."
+        },
+        {
+          "en": "Hi, he is my teacher.",
+          "fa": "سلام، او معلم من است."
+        }
       ]
     },
     {
-      "en": "Good morning",
-      "fa": "صبح بخیر",
-      "pron": "گود مورنینگ",
-      "emoji": "🌅",
+      "en": "Name",
+      "fa": "نام، اسم",
+      "pron": "نِیم",
+      "emoji": "🏷️",
       "image": "",
       "examples": [
-        { "en": "Good morning, Mom.", "fa": "صبح بخیر، مامان." },
-        { "en": "Good morning, teacher.", "fa": "صبح بخیر، معلم." }
+        {
+          "en": "My name is Ali.",
+          "fa": "اسم من علی است."
+        },
+        {
+          "en": "Her name is Sara.",
+          "fa": "اسم او سارا است."
+        }
       ]
     },
     {
-      "en": "Good afternoon",
-      "fa": "بعدازظهر بخیر",
-      "pron": "گود اَفتِرنون",
-      "emoji": "☀️",
+      "en": "First name",
+      "fa": "نام کوچک",
+      "pron": "فِرست نِیم",
+      "emoji": "👤",
       "image": "",
       "examples": [
-        { "en": "Good afternoon, Ali.", "fa": "بعدازظهر بخیر، علی." },
-        { "en": "Good afternoon, everyone.", "fa": "بعدازظهر بخیر، همه." }
+        {
+          "en": "My first name is Ali.",
+          "fa": "اسم کوچک من علی است."
+        },
+        {
+          "en": "His first name is Reza.",
+          "fa": "اسم کوچک او رضا است."
+        }
       ]
     },
     {
-      "en": "Good evening",
-      "fa": "عصر بخیر",
-      "pron": "گود ایونینگ",
-      "emoji": "🌆",
+      "en": "Last name",
+      "fa": "نام خانوادگی",
+      "pron": "لَست نِیم",
+      "emoji": "📛",
       "image": "",
       "examples": [
-        { "en": "Good evening, Dad.", "fa": "عصر بخیر، بابا." },
-        { "en": "Good evening, Sara.", "fa": "عصر بخیر، سارا." }
+        {
+          "en": "My last name is Ahmadi.",
+          "fa": "نام خانوادگی من احمدی است."
+        },
+        {
+          "en": "Her last name is Mohammadi.",
+          "fa": "نام خانوادگی او محمدی است."
+        }
       ]
     },
     {
-      "en": "Good night",
-      "fa": "شب بخیر",
-      "pron": "گود نایت",
-      "emoji": "🌙",
-      "image": "",
-      "examples": [
-        { "en": "Good night, Mom.", "fa": "شب بخیر، مامان." },
-        { "en": "Good night, everyone.", "fa": "شب بخیر، همه." }
-      ]
-    },
-    {
-      "en": "Goodbye",
-      "fa": "خداحافظ",
-      "pron": "گودبای",
-      "emoji": "👋",
-      "image": "",
-      "examples": [
-        { "en": "Goodbye, Ali.", "fa": "خداحافظ، علی." },
-        { "en": "Goodbye, my friend.", "fa": "خداحافظ، دوست من." }
-      ]
-    },
-    {
-      "en": "Bye",
-      "fa": "فعلاً خداحافظ",
-      "pron": "بای",
-      "emoji": "🙋",
-      "image": "",
-      "examples": [
-        { "en": "Bye, Sara!", "fa": "فعلاً خداحافظ، سارا!" },
-        { "en": "Bye, see you soon.", "fa": "فعلاً خداحافظ، به‌زودی می‌بینمت." }
-      ]
-    },
-    {
-      "en": "See you",
-      "fa": "می‌بینمت",
-      "pron": "سی یو",
+      "en": "Meet",
+      "fa": "ملاقات کردن، آشنا شدن",
+      "pron": "میت",
       "emoji": "🤝",
       "image": "",
       "examples": [
-        { "en": "See you tomorrow.", "fa": "فردا می‌بینمت." },
-        { "en": "See you later.", "fa": "بعداً می‌بینمت." }
+        {
+          "en": "I am happy to meet you.",
+          "fa": "من از آشنایی با تو خوشحالم."
+        },
+        {
+          "en": "He is happy to meet Sara.",
+          "fa": "او از آشنایی با سارا خوشحال است."
+        }
       ]
     },
     {
-      "en": "How are you?",
-      "fa": "حالت چطوره؟",
-      "pron": "هاو آر یو",
-      "emoji": "🤔",
-      "image": "",
-      "examples": [
-        { "en": "Hello! How are you?", "fa": "سلام! حالت چطوره؟" },
-        { "en": "Hi, Ali. How are you?", "fa": "سلام، علی. حالت چطوره؟" }
-      ]
-    },
-    {
-      "en": "I'm fine",
-      "fa": "من خوبم",
-      "pron": "آیم فاین",
-      "emoji": "😃",
-      "image": "",
-      "examples": [
-        { "en": "I'm fine, thank you.", "fa": "من خوبم، ممنون." },
-        { "en": "I'm fine today.", "fa": "امروز حالم خوب است." }
-      ]
-    },
-    {
-      "en": "Thank you",
-      "fa": "متشکرم",
-      "pron": "ثَنک یو",
-      "emoji": "🙏",
-      "image": "",
-      "examples": [
-        { "en": "Thank you, Ali.", "fa": "متشکرم، علی." },
-        { "en": "Thank you very much.", "fa": "خیلی متشکرم." }
-      ]
-    },
-    {
-      "en": "Please",
-      "fa": "لطفاً",
-      "pron": "پلیز",
-      "emoji": "😊",
-      "image": "",
-      "examples": [
-        { "en": "Come in, please.", "fa": "لطفاً داخل بیا." },
-        { "en": "Please sit down.", "fa": "لطفاً بنشین." }
-      ]
-    },
-    {
-      "en": "You're welcome",
-      "fa": "خواهش می‌کنم",
-      "pron": "یور وِلکِم",
-      "emoji": "🤗",
-      "image": "",
-      "examples": [
-        { "en": "Thank you! You're welcome.", "fa": "ممنون! خواهش می‌کنم." },
-        { "en": "You're welcome, my friend.", "fa": "خواهش می‌کنم، دوست من." }
-      ]
-    },
-    {
-      "en": "Nice to meet you",
-      "fa": "از آشنایی با تو خوشحالم",
-      "pron": "نایس تو میت یو",
-      "emoji": "🤝",
-      "image": "",
-      "examples": [
-        { "en": "Hello! Nice to meet you.", "fa": "سلام! از آشنایی با تو خوشحالم." },
-        { "en": "Nice to meet you, Sara.", "fa": "از آشنایی با تو خوشحالم، سارا." }
-      ]
-    },
-    {
-      "en": "What's your name?",
-      "fa": "اسمت چیه؟",
-      "pron": "واتس یور نِیم",
-      "emoji": "❓",
-      "image": "",
-      "examples": [
-        { "en": "Hello! What's your name?", "fa": "سلام! اسمت چیه؟" },
-        { "en": "What's your name, please?", "fa": "لطفاً اسمت چیه؟" }
-      ]
-    },
-    {
-      "en": "My name is",
-      "fa": "اسم من ... است",
-      "pron": "مای نِیم ایز",
+      "en": "Too",
+      "fa": "هم، همچنین",
+      "pron": "تو",
       "emoji": "🙋",
       "image": "",
       "examples": [
-        { "en": "My name is Ali.", "fa": "اسم من علی است." },
-        { "en": "My name is Sara.", "fa": "اسم من سارا است." }
+        {
+          "en": "I am a student too.",
+          "fa": "من هم دانش‌آموز هستم."
+        },
+        {
+          "en": "She is happy too.",
+          "fa": "او هم خوشحال است."
+        }
       ]
     },
     {
-      "en": "Excuse me",
-      "fa": "ببخشید (برای جلب توجه)",
-      "pron": "اِکسکیوز می",
-      "emoji": "🙋‍♂️",
+      "en": "Again",
+      "fa": "دوباره، مجدداً",
+      "pron": "اَگِن",
+      "emoji": "🔁",
       "image": "",
       "examples": [
-        { "en": "Excuse me, please.", "fa": "ببخشید، لطفاً." },
-        { "en": "Excuse me, are you Ali?", "fa": "ببخشید، شما علی هستید؟" }
+        {
+          "en": "I am here again.",
+          "fa": "من دوباره اینجا هستم."
+        },
+        {
+          "en": "He is here again.",
+          "fa": "او دوباره اینجا است."
+        }
       ]
     },
     {
       "en": "Sorry",
-      "fa": "متأسفم / ببخشید",
+      "fa": "متأسفم، ببخشید",
       "pron": "ساری",
-      "emoji": "😔",
+      "emoji": "🙏",
       "image": "",
       "examples": [
-        { "en": "I'm sorry.", "fa": "متأسفم." },
-        { "en": "Sorry, I'm late.", "fa": "ببخشید، دیر کردم." }
+        {
+          "en": "I am sorry.",
+          "fa": "من متأسفم."
+        },
+        {
+          "en": "She is sorry too.",
+          "fa": "او هم متأسف است."
+        }
       ]
     },
     {
-      "en": "Welcome",
-      "fa": "خوش آمدی",
-      "pron": "وِلکِم",
-      "emoji": "🏡",
+      "en": "Book",
+      "fa": "کتاب",
+      "pron": "بوک",
+      "emoji": "📖",
       "image": "",
       "examples": [
-        { "en": "Welcome to my home.", "fa": "به خانه من خوش آمدی." },
-        { "en": "Welcome, my friend.", "fa": "خوش آمدی، دوست من." }
+        {
+          "en": "It is my book.",
+          "fa": "این کتاب من است."
+        },
+        {
+          "en": "This book is blue.",
+          "fa": "این کتاب آبی است."
+        }
       ]
-    }
-  ],
-
-  "grammar": {
-    "title": "ساخت جمله‌های ساده با فعل To Be",
-    "text": "در این درس یاد می‌گیریم چطور خودمان را معرفی کنیم و به سؤال‌های ساده پاسخ بدهیم.\n\nI am = من هستم\nYou are = تو هستی / شما هستید\nHe is = او (مذکر) است\nShe is = او (مونث) است\n\nبرای معرفی خودمان:\nMy name is Ali. = اسم من علی است.\nI am Ali. = من علی هستم.\n\nبرای پرسیدن نام:\nWhat's your name? = اسمت چیست؟\n\nبرای پرسیدن حال یک نفر:\nHow are you? = حالت چطور است؟\n\nبرای پاسخ:\nI'm fine. = من خوبم.\nI'm fine, thank you. = من خوبم، ممنون.\n\nنکته: I'm شکل کوتاه I am است و What's شکل کوتاه What is است.",
-    "readFa": true,
-    "exerciseReorder": [
-      {
-        "correct": "My name is Ali.",
-        "words": ["Ali.", "is", "My", "name"]
-      },
-      {
-        "correct": "How are you?",
-        "words": ["you?", "How", "are"]
-      },
-      {
-        "correct": "I am fine.",
-        "words": ["fine.", "I", "am"]
-      }
-    ],
-    "exerciseFill": [
-      { "sentence": "My name ___ Ali.", "answer": "is" },
-      { "sentence": "I ___ fine.", "answer": "am" },
-      { "sentence": "How ___ you?", "answer": "are" }
-    ]
-  },
-
-  "conversation": {
-    "title": "Meeting a New Friend",
-    "lines": [
-      {
-        "speaker": "Ali",
-        "en": "Hello! Good morning.",
-        "fa": "سلام! صبح بخیر."
-      },
-      {
-        "speaker": "Sara",
-        "en": "Hi! Good morning.",
-        "fa": "سلام! صبح بخیر."
-      },
-      {
-        "speaker": "Ali",
-        "en": "What's your name?",
-        "fa": "اسمت چیه؟"
-      },
-      {
-        "speaker": "Sara",
-        "en": "My name is Sara. What's your name?",
-        "fa": "اسم من سارا است. اسم تو چیه؟"
-      },
-      {
-        "speaker": "Ali",
-        "en": "My name is Ali. Nice to meet you.",
-        "fa": "اسم من علی است. از آشنایی با تو خوشحالم."
-      },
-      {
-        "speaker": "Sara",
-        "en": "Nice to meet you, too.",
-        "fa": "من هم از آشنایی با تو خوشحالم."
-      },
-      {
-        "speaker": "Ali",
-        "en": "How are you?",
-        "fa": "حالت چطوره؟"
-      },
-      {
-        "speaker": "Sara",
-        "en": "I'm fine, thank you. And you?",
-        "fa": "من خوبم، ممنون. تو چطوری؟"
-      },
-      {
-        "speaker": "Ali",
-        "en": "I'm fine, too. Goodbye!",
-        "fa": "من هم خوبم. خداحافظ!"
-      },
-      {
-        "speaker": "Sara",
-        "en": "Bye! See you later.",
-        "fa": "خداحافظ! بعداً می‌بینمت."
-      }
-    ]
-  },
-
-  "speaking": [
-    { "en": "Hello! My name is Ali.", "fa": "سلام! اسم من علی است." },
-    { "en": "Good morning!", "fa": "صبح بخیر!" },
-    { "en": "How are you?", "fa": "حالت چطوره؟" },
-    { "en": "I'm fine, thank you.", "fa": "من خوبم، ممنون." },
-    { "en": "Nice to meet you.", "fa": "از آشنایی با تو خوشحالم." },
-    { "en": "Goodbye! See you later.", "fa": "خداحافظ! بعداً می‌بینمت." }
-  ],
-
-  "listening": [
-    {
-      "type": "choice",
-      "audioText": "Good morning.",
-      "options": [
-        "Good morning.",
-        "Good night.",
-        "Goodbye."
-      ],
-      "answer": "Good morning."
     },
     {
-      "type": "choice",
-      "audioText": "My name is Sara.",
-      "options": [
-        "My name is Ali.",
-        "My name is Sara.",
-        "How are you?"
-      ],
-      "answer": "My name is Sara."
+      "en": "Student",
+      "fa": "دانش‌آموز، دانشجو",
+      "pron": "اِستودِنت",
+      "emoji": "🎓",
+      "image": "",
+      "examples": [
+        {
+          "en": "I am a student.",
+          "fa": "من دانش‌آموز هستم."
+        },
+        {
+          "en": "She is a student too.",
+          "fa": "او هم دانش‌آموز است."
+        }
+      ]
     },
     {
-      "type": "choice",
-      "audioText": "I'm fine, thank you.",
-      "options": [
-        "I'm sorry.",
-        "I'm fine, thank you.",
-        "Good night."
-      ],
-      "answer": "I'm fine, thank you."
-    }
-  ],
-
-  "story": {
-    "title": "My New Friend",
-    "text": "Hello! My name is Ali. I meet a new friend. Her name is Sara. I say, \"Good morning!\" She says, \"Hello, Ali!\" I ask, \"How are you?\" She says, \"I'm fine, thank you.\" I say, \"Nice to meet you.\" She smiles. We are happy.",
-    "translation": "سلام! اسم من علی است. من با یک دوست جدید آشنا می‌شوم. اسم او سارا است. من می‌گویم: «صبح بخیر!» او می‌گوید: «سلام، علی!» من می‌پرسم: «حالت چطوره؟» او می‌گوید: «من خوبم، ممنون.» من می‌گویم: «از آشنایی با تو خوشحالم.» او لبخند می‌زند. ما خوشحال هستیم.",
-    "newWords": [
-      { "en": "Meet", "fa": "ملاقات کردن / آشنا شدن" },
-      { "en": "New", "fa": "جدید" },
-      { "en": "Her", "fa": "او (برای مالکیت مؤنث)" },
-      { "en": "Smiles", "fa": "لبخند می‌زند" }
-    ]
-  },
-
-  "quiz": [
-    {
-      "question": "معنی Hello چیست؟",
-      "options": ["خداحافظ", "سلام", "شب بخیر"],
-      "answer": "سلام"
+      "en": "Teacher",
+      "fa": "معلم، آموزگار",
+      "pron": "تیچِر",
+      "emoji": "👩‍🏫",
+      "image": "",
+      "examples": [
+        {
+          "en": "He is a teacher.",
+          "fa": "او معلم است."
+        },
+        {
+          "en": "I am a teacher.",
+          "fa": "من معلم هستم."
+        }
+      ]
     },
     {
-      "question": "برای صبح بخیر چه می‌گوییم؟",
-      "options": ["Good night", "Good morning", "Goodbye"],
-      "answer": "Good morning"
+      "en": "Manager",
+      "fa": "مدیر",
+      "pron": "مَنِجِر",
+      "emoji": "👨‍💼",
+      "image": "",
+      "examples": [
+        {
+          "en": "He is a manager.",
+          "fa": "او مدیر است."
+        },
+        {
+          "en": "She is a manager too.",
+          "fa": "او هم مدیر است."
+        }
+      ]
     },
     {
-      "question": "معنی How are you? چیست؟",
-      "options": ["اسمت چیست؟", "حالت چطور است؟", "کجا می‌روی؟"],
-      "answer": "حالت چطور است؟"
+      "en": "Doctor",
+      "fa": "پزشک، دکتر",
+      "pron": "داکتِر",
+      "emoji": "👨‍⚕️",
+      "image": "",
+      "examples": [
+        {
+          "en": "I am a doctor.",
+          "fa": "من پزشک هستم."
+        },
+        {
+          "en": "He is a doctor.",
+          "fa": "او پزشک است."
+        }
+      ]
     },
     {
-      "question": "کدام پاسخ برای How are you? مناسب است؟",
-      "options": ["I'm fine.", "Goodbye.", "My name is Ali."],
-      "answer": "I'm fine."
+      "en": "Dentist",
+      "fa": "دندان‌پزشک",
+      "pron": "دِنتیست",
+      "emoji": "🦷",
+      "image": "",
+      "examples": [
+        {
+          "en": "She is a dentist.",
+          "fa": "او دندان‌پزشک است."
+        },
+        {
+          "en": "He is a dentist too.",
+          "fa": "او هم دندان‌پزشک است."
+        }
+      ]
     },
     {
-      "question": "جای خالی را پر کن: My name ___ Ali.",
-      "options": ["am", "are", "is"],
-      "answer": "is"
+      "en": "Nurse",
+      "fa": "پرستار",
+      "pron": "نِرس",
+      "emoji": "👩‍⚕️",
+      "image": "",
+      "examples": [
+        {
+          "en": "I am a nurse.",
+          "fa": "من پرستار هستم."
+        },
+        {
+          "en": "She is a nurse.",
+          "fa": "او پرستار است."
+        }
+      ]
     },
     {
-      "question": "معنی Nice to meet you چیست؟",
-      "options": ["شب بخیر", "از آشنایی با تو خوشحالم", "متأسفم"],
-      "answer": "از آشنایی با تو خوشحالم"
+      "en": "Cat",
+      "fa": "گربه",
+      "pron": "کَت",
+      "emoji": "🐈",
+      "image": "",
+      "examples": [
+        {
+          "en": "It is a cat.",
+          "fa": "آن یک گربه است."
+        },
+        {
+          "en": "My cat is small.",
+          "fa": "گربه من کوچک است."
+        }
+      ]
     },
     {
-      "question": "برای خداحافظی کدام عبارت مناسب است؟",
-      "options": ["Goodbye", "Good morning", "Thank you"],
-      "answer": "Goodbye"
+      "en": "Garden",
+      "fa": "باغ، باغچه",
+      "pron": "گاردِن",
+      "emoji": "🌳",
+      "image": "",
+      "examples": [
+        {
+          "en": "It is my garden.",
+          "fa": "این باغ من است."
+        },
+        {
+          "en": "My garden is beautiful.",
+          "fa": "باغ من زیبا است."
+        }
+      ]
     },
     {
-      "question": "جای خالی را پر کن: I ___ fine.",
-      "options": ["is", "are", "am"],
-      "answer": "am"
+      "en": "Blue",
+      "fa": "آبی",
+      "pron": "بلو",
+      "emoji": "🔵",
+      "image": "",
+      "examples": [
+        {
+          "en": "It is blue.",
+          "fa": "آن آبی است."
+        },
+        {
+          "en": "My car is blue.",
+          "fa": "ماشین من آبی است."
+        }
+      ]
+    },
+    {
+      "en": "Car",
+      "fa": "ماشین، خودرو",
+      "pron": "کار",
+      "emoji": "🚗",
+      "image": "",
+      "examples": [
+        {
+          "en": "It is my car.",
+          "fa": "این ماشین من است."
+        },
+        {
+          "en": "His car is blue.",
+          "fa": "ماشین او آبی است."
+        }
+      ]
     }
   ]
 }
