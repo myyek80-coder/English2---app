@@ -60,6 +60,29 @@ function playSequence(sentences) {
   });
 }
 const speak = text => playSequence([text]);
+/* ===== ذخیره پیشرفت کاربر ===== */
+const STORAGE_KEY = "english_app_completed_lessons";
+
+function getCompletedLessons() {
+  try {
+    return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+  } catch {
+    return [];
+  }
+}
+
+function markLessonCompleted(lessonId) {
+  if (!lessonId) return;
+  const completed = getCompletedLessons();
+  if (!completed.includes(lessonId)) {
+    completed.push(lessonId);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(completed));
+  }
+}
+
+function isLessonCompleted(lessonId) {
+  return getCompletedLessons().includes(lessonId);
+}
 
 /* ===== دریافت اطلاعات ===== */
 async function fetchJSON(path) {
@@ -163,6 +186,9 @@ function renderLevel(level) {
   APP.currentLevel = level;
   APP.currentLesson = null;
   const lessons = [...getArray(level.lessons)].sort(byOrder);
+  const completedCount = lessons.filter(l => isLessonCompleted(l.id)).length;
+  const progressPercent = lessons.length ? Math.round((completedCount / lessons.length) * 100) : 0;
+
   APP.root.innerHTML = `
     ${renderHeader(level.title, "home")}
     <main class="page">
@@ -170,28 +196,49 @@ function renderLevel(level) {
         <span class="level-tag">${escapeHTML(level.subtitle)}</span>
         <h1>${escapeHTML(level.title)}</h1>
         <p>${escapeHTML(level.description)}</p>
+        ${lessons.length ? `
+          <div class="level-progress-box">
+            <div class="level-progress-text">
+              <span>پیشرفت شما: ${completedCount} از ${lessons.length} درس</span>
+              <span>${progressPercent}٪</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" style="width:${progressPercent}%"></div>
+            </div>
+          </div>
+        ` : ""}
       </section>
       ${renderHeading("درس‌های این سطح", `${lessons.length} درس در دسترس است.`, "📘")}
       ${lessons.length ? `
         <div class="lessons-list">
-          ${lessons.map((lesson, index) => `
-            <button class="lesson-row" data-action="lesson" data-id="${escapeHTML(lesson.id)}">
-              <div class="lesson-hex" style="background:${getSafeColor(lesson.color)}">${index + 1}</div>
-              <div class="lesson-info">
-                <div class="lesson-title-en">${escapeHTML(lesson.subtitle)}</div>
-                <div class="lesson-title-fa">${escapeHTML(lesson.title)}</div>
-                <div class="lesson-meta">⏱ ${Number(lesson.duration) || 0} دقیقه</div>
-              </div>
-              <span class="badge-free">رایگان</span>
-            </button>`).join("")}
-        </div>` : `
+          ${lessons.map((lesson, index) => {
+            const done = isLessonCompleted(lesson.id);
+            return `
+              <button class="lesson-row" data-action="lesson" data-id="${escapeHTML(lesson.id)}">
+                <div class="lesson-hex" style="background:${getSafeColor(lesson.color)}">${done ? "✓" : index + 1}</div>
+                <div class="lesson-info">
+                  <div class="lesson-title-en">${escapeHTML(lesson.subtitle)}</div>
+                  <div class="lesson-title-fa">${escapeHTML(lesson.title)}</div>
+                  <div class="lesson-meta">⏱ ${Number(lesson.duration) || 0} دقیقه</div>
+                </div>
+                ${done
+                  ? `<span class="badge-completed">تکمیل شد ✅</span>`
+                  : `<span class="badge-free">رایگان</span>`}
+              </button>
+            `;
+          }).join("")}
+        </div>
+      ` : `
         <div class="empty-state">
           <div>📭</div>
           <h3>هنوز درسی اضافه نشده</h3>
           <p>درس‌های این سطح در آینده اضافه خواهند شد.</p>
-        </div>`}
-    </main>`;
+        </div>
+      `}
+    </main>
+  `;
 }
+
 
 /* ===== فهرست بخش‌های درس ===== */
 function renderLessonMenu() {
@@ -457,19 +504,30 @@ function submitQuiz() {
     else if (answer === String(question.answer)) correct++;
   });
   const percentage = Math.round(correct / questions.length * 100);
-  const message = percentage >= 80 ? "عالی بود! به همین شکل ادامه بده. 🌟"
-    : percentage >= 50 ? "خوب بود؛ با کمی تمرین بهتر می‌شوی. 👍"
-    : "پیشنهاد می‌کنیم دوباره درس را مرور کنی. 📚";
+  const passed = percentage >= 70;
+
+  if (passed && APP.currentLesson?.id) {
+    markLessonCompleted(APP.currentLesson.id);
+  }
+
+  const message = passed
+    ? "عالی بود! این درس با موفقیت تکمیل شد. 🌟"
+    : percentage >= 50
+      ? "خوب بود؛ برای ثبت تکمیل درس به حداقل ۷۰٪ نیاز داری. 👍"
+      : "پیشنهاد می‌کنیم دوباره درس را مرور کنی. 📚";
+
   result.innerHTML = `
     <div class="quiz-result">
       <div class="result-score">${percentage}٪</div>
-      <h2>نتیجه آزمون</h2>
+      <h2>${passed ? "تبریک! درس تکمیل شد" : "نتیجه آزمون"}</h2>
       <p>پاسخ صحیح: ${correct} از ${questions.length}</p>
       ${unanswered ? `<p>سؤال بدون پاسخ: ${unanswered}</p>` : ""}
       <p>${message}</p>
-    </div>`;
+    </div>
+  `;
   result.scrollIntoView({ behavior: "smooth", block: "center" });
 }
+
 
 /* ===== تمرین‌ها ===== */
 function updateSelectedWords(index) {
