@@ -1,4 +1,3 @@
-
 {
   "id": "lesson1",
   "title": "درس اول: لغات پایه انگلیسی",
@@ -348,6 +347,7 @@
   "conversation": {
     "id": "conversation-lesson-1",
     "title": "Meeting and Greeting",
+    "titleFa": "آشنایی و احوال‌پرسی",
     "description": "آشنایی و احوال‌پرسی بین دو دوست",
     "enabled": true,
     "lines": [
