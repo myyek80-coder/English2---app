@@ -1214,3 +1214,6 @@ button:active:not(:disabled) {
     transition: none !important;
   }
 }
+.conversation-fa.hidden {
+  display: none !important;
+}
