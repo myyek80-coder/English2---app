@@ -638,3 +638,4 @@ if (APP.root) {
 } else {
   console.error("عنصر app در index.html پیدا نشد.");
 }
+document.head.insertAdjacentHTML("beforeend", "<style>.conversation-heading{display:block !important;width:100% !important;text-align:center !important}.conversation-heading h1,.conversation-heading p{display:block !important;width:100% !important;margin-left:auto !important;margin-right:auto !important;text-align:center !important}</style>");
