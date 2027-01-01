@@ -451,4 +451,329 @@
       }
     ]
   }
-}
+
+  "grammar": {
+    "id": "grammar-lesson-1",
+    "title": "Subject Pronouns + Verb to Be",
+    "titleFa": "ضمایر فاعلی و فعل بودن",
+    "description": "آشنایی با ضمایر فاعلی و فعل am, is, are",
+    "enabled": true,
+    "content": [
+      {
+        "type": "heading",
+        "text": "1. Subject Pronouns – ضمایر فاعلی"
+      },
+      {
+        "type": "paragraph",
+        "text": "در زبان انگلیسی، ضمایر فاعلی کلماتی هستند که به جای نام افراد، حیوانات یا چیزها استفاده می‌شوند. این ضمایر معمولاً در ابتدای جمله قرار می‌گیرند."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**I** = من",
+          "**You** = تو، شما",
+          "**He** = او (برای مرد)",
+          "**She** = او (برای زن)",
+          "**It** = آن (برای حیوان یا اشیا)",
+          "**We** = ما",
+          "**They** = آن‌ها"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "2. Verb to Be – فعل بودن"
+      },
+      {
+        "type": "paragraph",
+        "text": "فعل to be در زمان حال سه شکل دارد: **am**، **is** و **are**. انتخاب شکل درست به ضمیر فاعلی بستگی دارد."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**I → am**",
+          "**He → is**",
+          "**She → is**",
+          "**It → is**",
+          "**You → are**",
+          "**We → are**",
+          "**They → are**"
+        ]
+      },
+      {
+        "type": "example",
+        "en": "I am a student.",
+        "fa": "من دانش‌آموز هستم."
+      },
+      {
+        "type": "example",
+        "en": "She is a teacher.",
+        "fa": "او معلم است."
+      },
+      {
+        "type": "example",
+        "en": "They are happy.",
+        "fa": "آن‌ها خوشحال هستند."
+      },
+      {
+        "type": "heading",
+        "text": "3. Positive Sentences – جملات مثبت"
+      },
+      {
+        "type": "paragraph",
+        "text": "برای ساختن جمله مثبت، ابتدا ضمیر فاعلی و سپس شکل مناسب فعل to be را قرار می‌دهیم."
+      },
+      {
+        "type": "example",
+        "en": "He is a doctor.",
+        "fa": "او پزشک است."
+      },
+      {
+        "type": "example",
+        "en": "We are students.",
+        "fa": "ما دانش‌آموز هستیم."
+      },
+      {
+        "type": "heading",
+        "text": "4. Negative Sentences – جملات منفی"
+      },
+      {
+        "type": "paragraph",
+        "text": "برای منفی کردن جمله، کلمه **not** را بعد از am، is یا are قرار می‌دهیم."
+      },
+      {
+        "type": "example",
+        "en": "I am not a teacher.",
+        "fa": "من معلم نیستم."
+      },
+      {
+        "type": "example",
+        "en": "He is not a doctor.",
+        "fa": "او پزشک نیست."
+      },
+      {
+        "type": "example",
+        "en": "They are not students.",
+        "fa": "آن‌ها دانش‌آموز نیستند."
+      },
+      {
+        "type": "heading",
+        "text": "5. Questions – جملات سؤالی"
+      },
+      {
+        "type": "paragraph",
+        "text": "برای ساختن سؤال، am، is یا are را به ابتدای جمله می‌آوریم."
+      },
+      {
+        "type": "example",
+        "en": "Are you a student?",
+        "fa": "آیا تو دانش‌آموز هستی؟"
+      },
+      {
+        "type": "example",
+        "en": "Is she a teacher?",
+        "fa": "آیا او معلم است؟"
+      },
+      {
+        "type": "example",
+        "en": "Are they happy?",
+        "fa": "آیا آن‌ها خوشحال هستند؟"
+      },
+      {
+        "type": "heading",
+        "text": "6. Short Forms – شکل‌های کوتاه"
+      },
+      {
+        "type": "list",
+        "items": [
+          "**I am → I'm**",
+          "**You are → You're**",
+          "**He is → He's**",
+          "**She is → She's**",
+          "**It is → It's**",
+          "**We are → We're**",
+          "**They are → They're**"
+        ]
+      },
+      {
+        "type": "note",
+        "text": "نکته مهم: همیشه به ضمیر فاعلی توجه کن تا شکل درست am، is یا are را انتخاب کنی."
+      }
+    ],
+    "media": [],
+    "exerciseFill": [
+      {
+        "sentence": "I ___ a student.",
+        "answer": "am"
+      },
+      {
+        "sentence": "She ___ a teacher.",
+        "answer": "is"
+      },
+      {
+        "sentence": "They ___ happy.",
+        "answer": "are"
+      },
+      {
+        "sentence": "He ___ not a doctor.",
+        "answer": "is"
+      },
+      {
+        "sentence": "We ___ students.",
+        "answer": "are"
+      }
+    ],
+    "exerciseReorder": [
+      {
+        "words": ["am", "I", "student", "a"],
+        "correct": "I am a student."
+      },
+      {
+        "words": ["is", "She", "teacher", "a"],
+        "correct": "She is a teacher."
+      },
+      {
+        "words": ["you", "Are", "student", "a"],
+        "correct": "Are you a student?"
+      },
+      {
+        "words": ["not", "He", "doctor", "is", "a"],
+        "correct": "He is not a doctor."
+      }
+    ]
+  },
+  "story": {
+    "id": "story-lesson-1",
+    "title": "A New Friend",
+    "titleFa": "یک دوست جدید",
+    "description": "آشنایی علی و سارا",
+    "enabled": true,
+    "text": [
+      {
+        "en": "Hello! My name is Ali.",
+        "fa": "سلام! اسم من علی است."
+      },
+      {
+        "en": "I am a student.",
+        "fa": "من دانش‌آموز هستم."
+      },
+      {
+        "en": "This is Sara. She is my new friend.",
+        "fa": "این سارا است. او دوست جدید من است."
+      },
+      {
+        "en": "She is a student too.",
+        "fa": "او هم دانش‌آموز است."
+      },
+      {
+        "en": "Her book is blue.",
+        "fa": "کتاب او آبی است."
+      },
+      {
+        "en": "We are happy.",
+        "fa": "ما خوشحال هستیم."
+      },
+      {
+        "en": "Nice to meet you!",
+        "fa": "از آشنایی با تو خوشحالم!"
+      }
+    ],
+    "media": []
+  },
+  "quiz": {
+    "id": "quiz-lesson-1",
+    "title": "Lesson 1 Quiz",
+    "titleFa": "آزمون درس اول",
+    "description": "سنجش یادگیری لغات و گرامر درس اول",
+    "enabled": true,
+    "passScore": 70,
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple",
+        "question": "معنی کلمه Hello چیست؟",
+        "options": ["خداحافظ", "سلام", "متشکرم", "ببخشید"],
+        "answer": 1
+      },
+      {
+        "id": "q2",
+        "type": "multiple",
+        "question": "کدام ضمیر به معنی «او» برای مرد است؟",
+        "options": ["She", "It", "He", "They"],
+        "answer": 2
+      },
+      {
+        "id": "q3",
+        "type": "multiple",
+        "question": "جای خالی را کامل کن: I ___ a student.",
+        "options": ["is", "are", "am"],
+        "answer": 2
+      },
+      {
+        "id": "q4",
+        "type": "multiple",
+        "question": "جای خالی را کامل کن: She ___ a teacher.",
+        "options": ["am", "is", "are"],
+        "answer": 1
+      },
+      {
+        "id": "q5",
+        "type": "multiple",
+        "question": "معنی کلمه Dentist چیست؟",
+        "options": ["پزشک", "پرستار", "دندان‌پزشک", "معلم"],
+        "answer": 2
+      },
+      {
+        "id": "q6",
+        "type": "multiple",
+        "question": "کدام جمله صحیح است؟",
+        "options": [
+          "He are a doctor.",
+          "He am a doctor.",
+          "He is a doctor."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "q7",
+        "type": "multiple",
+        "question": "شکل منفی جمله I am a student کدام است؟",
+        "options": [
+          "I not am a student.",
+          "I am not a student.",
+          "I is not a student."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "q8",
+        "type": "multiple",
+        "question": "معنی کلمه Garden چیست؟",
+        "options": ["ماشین", "باغ", "کتاب", "گربه"],
+        "answer": 1
+      },
+      {
+        "id": "q9",
+        "type": "multiple",
+        "question": "کدام جمله سؤالی صحیح است؟",
+        "options": [
+          "You are a student?",
+          "Are you a student?",
+          "Is you a student?"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "q10",
+        "type": "multiple",
+        "question": "معنی جمله Nice to meet you چیست؟",
+        "options": [
+          "خداحافظ",
+          "حالت چطور است؟",
+          "از آشنایی با تو خوشحالم.",
+          "اسم تو چیست؟"
+        ],
+        "answer": 2
+      }
+    ]
+  }
+  }
