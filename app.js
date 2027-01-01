@@ -1110,16 +1110,34 @@ function checkReorder(index) {
   const exercise = APP.currentLesson.data.grammar.exerciseReorder[index];
   const selected = APP.exerciseAnswers[index] || [];
 
-  const answer = selected.map(
+  const answerWords = selected.map(
     wordIndex => exercise.words[wordIndex]
-  ).join(" ");
+  );
 
-  const correct = exercise.correct.trim();
+  const correctWords = String(exercise.correct || "")
+    .replace(/[.!?]+$/g, "")
+    .trim()
+    .split(/\s+/);
+
+  const normalizeWord = word =>
+    String(word)
+      .normalize("NFKC")
+      .toLowerCase()
+      .replace(/[.,!?;:]/g, "")
+      .trim();
+
+  const answer = answerWords.map(normalizeWord);
+  const correct = correctWords.map(normalizeWord);
+
   const feedback = document.getElementById(`reorder-feedback-${index}`);
 
   if (!feedback) return;
 
-  if (answer === correct) {
+  const isCorrect =
+    answer.length === correct.length &&
+    answer.every((word, i) => word === correct[i]);
+
+  if (isCorrect) {
     feedback.textContent = "آفرین! پاسخ درست است. ✅";
     feedback.className = "answer-feedback correct";
   } else {
@@ -1127,6 +1145,7 @@ function checkReorder(index) {
     feedback.className = "answer-feedback incorrect";
   }
 }
+
 
 function checkFillExercises() {
   const exercises = getArray(
