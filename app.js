@@ -345,7 +345,7 @@ function renderConversation() {
               <div class="speaker-name">${escapeHTML(line.speaker || "Speaker")}</div>
               <button class="conversation-message" data-action="speak" data-text="${escapeHTML(line.en)}">
                 <span class="conversation-en" lang="en" dir="ltr">${escapeHTML(line.en)}</span>
-                <span class="conversation-fa ${visible ? "" : "hidden"}">${escapeHTML(line.fa)}</span>
+                ${visible ? `<span class="conversation-fa">${escapeHTML(line.fa)}</span>` : ""}
                 <span class="message-sound">🔊</span>
               </button>
             </div>`).join("")}
