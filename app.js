@@ -381,6 +381,8 @@ function renderConversation() {
   const lines = getArray(conversation?.lines);
   if (!lines.length) return showMessage("محتوای مکالمه موجود نیست.");
   const visible = APP.conversationTranslationVisible;
+  console.log("عنوان انگلیسی:", conversation.title);
+console.log("عنوان فارسی:", conversation.titleFa);
   APP.root.innerHTML = `
     ${renderHeader("مکالمه", "menu")}
     <main class="page">
