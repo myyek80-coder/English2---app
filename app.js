@@ -404,7 +404,6 @@ function renderConversation() {
       </section>
     </main>`;
 }
-
 /* ===== داستان ===== */
 const cleanWord = word => word.replace(/[.,!?;:"()]/g, "");
 
