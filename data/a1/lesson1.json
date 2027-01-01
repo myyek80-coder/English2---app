@@ -1,3 +1,5 @@
+JSON
+
 {
   "id": "lesson1",
   "title": "درس اول: لغات پایه انگلیسی",
@@ -22,7 +24,7 @@
     },
     {
       "en": "Hi",
-      "fa": "سلام (خودمانی)",
+      "fa": "سلام",
       "pron": "های",
       "emoji": "😊",
       "image": "",
@@ -32,42 +34,42 @@
           "fa": "سلام، من دانش‌آموز هستم."
         },
         {
-          "en": "Hi, he is my teacher.",
-          "fa": "سلام، او معلم من است."
+          "en": "Hi, we are friends.",
+          "fa": "سلام، ما دوست هستیم."
         }
       ]
     },
     {
       "en": "Name",
-      "fa": "نام، اسم",
+      "fa": "نام",
       "pron": "نِیم",
-      "emoji": "🏷️",
+      "emoji": "🪪",
       "image": "",
       "examples": [
         {
           "en": "My name is Ali.",
-          "fa": "اسم من علی است."
+          "fa": "نام من علی است."
         },
         {
           "en": "Her name is Sara.",
-          "fa": "اسم او سارا است."
+          "fa": "نام او سارا است."
         }
       ]
     },
     {
       "en": "First name",
-      "fa": "نام کوچک",
+      "fa": "نام",
       "pron": "فِرست نِیم",
-      "emoji": "👤",
+      "emoji": "📝",
       "image": "",
       "examples": [
         {
           "en": "My first name is Ali.",
-          "fa": "اسم کوچک من علی است."
+          "fa": "نام من علی است."
         },
         {
           "en": "His first name is Reza.",
-          "fa": "اسم کوچک او رضا است."
+          "fa": "نام او رضا است."
         }
       ]
     },
@@ -75,7 +77,7 @@
       "en": "Last name",
       "fa": "نام خانوادگی",
       "pron": "لَست نِیم",
-      "emoji": "📛",
+      "emoji": "📋",
       "image": "",
       "examples": [
         {
@@ -83,8 +85,8 @@
           "fa": "نام خانوادگی من احمدی است."
         },
         {
-          "en": "Her last name is Mohammadi.",
-          "fa": "نام خانوادگی او محمدی است."
+          "en": "Her last name is Karimi.",
+          "fa": "نام خانوادگی او کریمی است."
         }
       ]
     },
@@ -97,11 +99,11 @@
       "examples": [
         {
           "en": "I am happy to meet you.",
-          "fa": "من از آشنایی با تو خوشحالم."
+          "fa": "از آشنایی با تو خوشحالم."
         },
         {
-          "en": "He is happy to meet Sara.",
-          "fa": "او از آشنایی با سارا خوشحال است."
+          "en": "We are happy to meet you.",
+          "fa": "ما از آشنایی با تو خوشحال هستیم."
         }
       ]
     },
@@ -109,33 +111,33 @@
       "en": "Too",
       "fa": "هم، همچنین",
       "pron": "تو",
-      "emoji": "🙋",
+      "emoji": "➕",
       "image": "",
       "examples": [
         {
-          "en": "I am a student too.",
-          "fa": "من هم دانش‌آموز هستم."
+          "en": "I am happy too.",
+          "fa": "من هم خوشحال هستم."
         },
         {
-          "en": "She is happy too.",
-          "fa": "او هم خوشحال است."
+          "en": "She is a student too.",
+          "fa": "او هم دانش‌آموز است."
         }
       ]
     },
     {
       "en": "Again",
-      "fa": "دوباره، مجدداً",
+      "fa": "دوباره",
       "pron": "اَگِن",
       "emoji": "🔁",
       "image": "",
       "examples": [
         {
-          "en": "I am here again.",
-          "fa": "من دوباره اینجا هستم."
+          "en": "Hello again, Ali.",
+          "fa": "دوباره سلام، علی."
         },
         {
-          "en": "He is here again.",
-          "fa": "او دوباره اینجا است."
+          "en": "We are here again.",
+          "fa": "ما دوباره اینجا هستیم."
         }
       ]
     },
@@ -151,8 +153,8 @@
           "fa": "من متأسفم."
         },
         {
-          "en": "She is sorry too.",
-          "fa": "او هم متأسف است."
+          "en": "He is sorry.",
+          "fa": "او متأسف است."
         }
       ]
     },
@@ -160,16 +162,16 @@
       "en": "Book",
       "fa": "کتاب",
       "pron": "بوک",
-      "emoji": "📖",
+      "emoji": "📘",
       "image": "",
       "examples": [
         {
-          "en": "It is my book.",
-          "fa": "این کتاب من است."
+          "en": "It is a book.",
+          "fa": "آن یک کتاب است."
         },
         {
-          "en": "This book is blue.",
-          "fa": "این کتاب آبی است."
+          "en": "My book is blue.",
+          "fa": "کتاب من آبی است."
         }
       ]
     },
@@ -185,25 +187,25 @@
           "fa": "من دانش‌آموز هستم."
         },
         {
-          "en": "She is a student too.",
-          "fa": "او هم دانش‌آموز است."
+          "en": "They are students.",
+          "fa": "آن‌ها دانش‌آموز هستند."
         }
       ]
     },
     {
       "en": "Teacher",
-      "fa": "معلم، آموزگار",
+      "fa": "معلم",
       "pron": "تیچِر",
       "emoji": "👩‍🏫",
       "image": "",
       "examples": [
         {
-          "en": "He is a teacher.",
+          "en": "She is a teacher.",
           "fa": "او معلم است."
         },
         {
-          "en": "I am a teacher.",
-          "fa": "من معلم هستم."
+          "en": "He is my teacher.",
+          "fa": "او معلم من است."
         }
       ]
     },
@@ -211,7 +213,7 @@
       "en": "Manager",
       "fa": "مدیر",
       "pron": "مَنِجِر",
-      "emoji": "👨‍💼",
+      "emoji": "💼",
       "image": "",
       "examples": [
         {
@@ -219,14 +221,14 @@
           "fa": "او مدیر است."
         },
         {
-          "en": "She is a manager too.",
-          "fa": "او هم مدیر است."
+          "en": "She is the manager.",
+          "fa": "او مدیر است."
         }
       ]
     },
     {
       "en": "Doctor",
-      "fa": "پزشک، دکتر",
+      "fa": "پزشک",
       "pron": "داکتِر",
       "emoji": "👨‍⚕️",
       "image": "",
@@ -253,8 +255,8 @@
           "fa": "او دندان‌پزشک است."
         },
         {
-          "en": "He is a dentist too.",
-          "fa": "او هم دندان‌پزشک است."
+          "en": "They are dentists.",
+          "fa": "آن‌ها دندان‌پزشک هستند."
         }
       ]
     },
@@ -266,12 +268,12 @@
       "image": "",
       "examples": [
         {
-          "en": "I am a nurse.",
-          "fa": "من پرستار هستم."
-        },
-        {
           "en": "She is a nurse.",
           "fa": "او پرستار است."
+        },
+        {
+          "en": "I am a nurse.",
+          "fa": "من پرستار هستم."
         }
       ]
     },
@@ -279,7 +281,7 @@
       "en": "Cat",
       "fa": "گربه",
       "pron": "کَت",
-      "emoji": "🐈",
+      "emoji": "🐱",
       "image": "",
       "examples": [
         {
@@ -287,8 +289,8 @@
           "fa": "آن یک گربه است."
         },
         {
-          "en": "My cat is small.",
-          "fa": "گربه من کوچک است."
+          "en": "The cat is happy.",
+          "fa": "گربه خوشحال است."
         }
       ]
     },
@@ -300,12 +302,12 @@
       "image": "",
       "examples": [
         {
-          "en": "It is my garden.",
-          "fa": "این باغ من است."
+          "en": "It is a garden.",
+          "fa": "آن یک باغ است."
         },
         {
-          "en": "My garden is beautiful.",
-          "fa": "باغ من زیبا است."
+          "en": "We are in the garden.",
+          "fa": "ما در باغ هستیم."
         }
       ]
     },
@@ -334,12 +336,12 @@
       "image": "",
       "examples": [
         {
-          "en": "It is my car.",
-          "fa": "این ماشین من است."
+          "en": "It is a car.",
+          "fa": "آن یک ماشین است."
         },
         {
-          "en": "His car is blue.",
-          "fa": "ماشین او آبی است."
+          "en": "My car is blue.",
+          "fa": "ماشین من آبی است."
         }
       ]
     }
@@ -352,106 +354,77 @@
     "enabled": true,
     "lines": [
       {
-        "id": "line-01",
         "speaker": "Ali",
-        "en": "Hello! Good morning.",
-        "fa": "سلام! صبح بخیر.",
-        "audio": ""
+        "en": "Hello!",
+        "fa": "سلام!"
       },
       {
-        "id": "line-02",
         "speaker": "Sara",
-        "en": "Hi! Good morning.",
-        "fa": "سلام! صبح بخیر.",
-        "audio": ""
+        "en": "Hi!",
+        "fa": "سلام!"
       },
       {
-        "id": "line-03",
         "speaker": "Ali",
-        "en": "What is your name?",
-        "fa": "اسمت چیست؟",
-        "audio": ""
+        "en": "My name is Ali. What is your name?",
+        "fa": "اسم من علی است. اسم تو چیست؟"
       },
       {
-        "id": "line-04",
         "speaker": "Sara",
-        "en": "My name is Sara. What is your name?",
-        "fa": "اسم من سارا است. اسم تو چیست؟",
-        "audio": ""
+        "en": "My name is Sara.",
+        "fa": "اسم من سارا است."
       },
       {
-        "id": "line-05",
         "speaker": "Ali",
-        "en": "I am Ali. Nice to meet you.",
-        "fa": "من علی هستم. از آشنایی با تو خوشحالم.",
-        "audio": ""
+        "en": "Nice to meet you.",
+        "fa": "از آشنایی با تو خوشحالم."
       },
       {
-        "id": "line-06",
         "speaker": "Sara",
         "en": "Nice to meet you too.",
-        "fa": "من هم از آشنایی با تو خوشحالم.",
-        "audio": ""
+        "fa": "من هم از آشنایی با تو خوشحالم."
       },
       {
-        "id": "line-07",
         "speaker": "Ali",
         "en": "How are you?",
-        "fa": "حالت چطور است؟",
-        "audio": ""
+        "fa": "حالت چطور است؟"
       },
       {
-        "id": "line-08",
         "speaker": "Sara",
-        "en": "I am fine, thank you. And you?",
-        "fa": "من خوبم، ممنون. تو چطوری؟",
-        "audio": ""
+        "en": "I am fine, thank you.",
+        "fa": "من خوبم، ممنون."
       },
       {
-        "id": "line-09",
         "speaker": "Ali",
-        "en": "I am fine too.",
-        "fa": "من هم خوبم.",
-        "audio": ""
-      },
-      {
-        "id": "line-10",
-        "speaker": "Sara",
         "en": "Are you a student?",
-        "fa": "آیا تو دانش‌آموز هستی؟",
-        "audio": ""
+        "fa": "آیا تو دانش‌آموز هستی؟"
       },
       {
-        "id": "line-11",
-        "speaker": "Ali",
-        "en": "Yes, I am. I am a student.",
-        "fa": "بله. من دانش‌آموز هستم.",
-        "audio": ""
-      },
-      {
-        "id": "line-12",
         "speaker": "Sara",
+        "en": "Yes, I am.",
+        "fa": "بله، هستم."
+      },
+      {
+        "speaker": "Ali",
         "en": "I am a student too.",
-        "fa": "من هم دانش‌آموز هستم.",
-        "audio": ""
+        "fa": "من هم دانش‌آموز هستم."
       },
       {
-        "id": "line-13",
-        "speaker": "Ali",
-        "en": "Goodbye, Sara!",
-        "fa": "خداحافظ، سارا!",
-        "audio": ""
-      },
-      {
-        "id": "line-14",
         "speaker": "Sara",
-        "en": "Bye, Ali! See you again.",
-        "fa": "خداحافظ، علی! دوباره می‌بینمت.",
-        "audio": ""
+        "en": "That's great!",
+        "fa": "عالیه!"
+      },
+      {
+        "speaker": "Ali",
+        "en": "Goodbye, Sara.",
+        "fa": "خداحافظ، سارا."
+      },
+      {
+        "speaker": "Sara",
+        "en": "Goodbye, Ali. See you again!",
+        "fa": "خداحافظ، علی. دوباره می‌بینمت!"
       }
     ]
-  }
-
+  },
   "grammar": {
     "id": "grammar-lesson-1",
     "title": "Subject Pronouns + Verb to Be",
@@ -640,140 +613,5 @@
         "correct": "He is not a doctor."
       }
     ]
-  },
-  "story": {
-    "id": "story-lesson-1",
-    "title": "A New Friend",
-    "titleFa": "یک دوست جدید",
-    "description": "آشنایی علی و سارا",
-    "enabled": true,
-    "text": [
-      {
-        "en": "Hello! My name is Ali.",
-        "fa": "سلام! اسم من علی است."
-      },
-      {
-        "en": "I am a student.",
-        "fa": "من دانش‌آموز هستم."
-      },
-      {
-        "en": "This is Sara. She is my new friend.",
-        "fa": "این سارا است. او دوست جدید من است."
-      },
-      {
-        "en": "She is a student too.",
-        "fa": "او هم دانش‌آموز است."
-      },
-      {
-        "en": "Her book is blue.",
-        "fa": "کتاب او آبی است."
-      },
-      {
-        "en": "We are happy.",
-        "fa": "ما خوشحال هستیم."
-      },
-      {
-        "en": "Nice to meet you!",
-        "fa": "از آشنایی با تو خوشحالم!"
-      }
-    ],
-    "media": []
-  },
-  "quiz": {
-    "id": "quiz-lesson-1",
-    "title": "Lesson 1 Quiz",
-    "titleFa": "آزمون درس اول",
-    "description": "سنجش یادگیری لغات و گرامر درس اول",
-    "enabled": true,
-    "passScore": 70,
-    "questions": [
-      {
-        "id": "q1",
-        "type": "multiple",
-        "question": "معنی کلمه Hello چیست؟",
-        "options": ["خداحافظ", "سلام", "متشکرم", "ببخشید"],
-        "answer": 1
-      },
-      {
-        "id": "q2",
-        "type": "multiple",
-        "question": "کدام ضمیر به معنی «او» برای مرد است؟",
-        "options": ["She", "It", "He", "They"],
-        "answer": 2
-      },
-      {
-        "id": "q3",
-        "type": "multiple",
-        "question": "جای خالی را کامل کن: I ___ a student.",
-        "options": ["is", "are", "am"],
-        "answer": 2
-      },
-      {
-        "id": "q4",
-        "type": "multiple",
-        "question": "جای خالی را کامل کن: She ___ a teacher.",
-        "options": ["am", "is", "are"],
-        "answer": 1
-      },
-      {
-        "id": "q5",
-        "type": "multiple",
-        "question": "معنی کلمه Dentist چیست؟",
-        "options": ["پزشک", "پرستار", "دندان‌پزشک", "معلم"],
-        "answer": 2
-      },
-      {
-        "id": "q6",
-        "type": "multiple",
-        "question": "کدام جمله صحیح است؟",
-        "options": [
-          "He are a doctor.",
-          "He am a doctor.",
-          "He is a doctor."
-        ],
-        "answer": 2
-      },
-      {
-        "id": "q7",
-        "type": "multiple",
-        "question": "شکل منفی جمله I am a student کدام است؟",
-        "options": [
-          "I not am a student.",
-          "I am not a student.",
-          "I is not a student."
-        ],
-        "answer": 1
-      },
-      {
-        "id": "q8",
-        "type": "multiple",
-        "question": "معنی کلمه Garden چیست؟",
-        "options": ["ماشین", "باغ", "کتاب", "گربه"],
-        "answer": 1
-      },
-      {
-        "id": "q9",
-        "type": "multiple",
-        "question": "کدام جمله سؤالی صحیح است؟",
-        "options": [
-          "You are a student?",
-          "Are you a student?",
-          "Is you a student?"
-        ],
-        "answer": 1
-      },
-      {
-        "id": "q10",
-        "type": "multiple",
-        "question": "معنی جمله Nice to meet you چیست؟",
-        "options": [
-          "خداحافظ",
-          "حالت چطور است؟",
-          "از آشنایی با تو خوشحالم.",
-          "اسم تو چیست؟"
-        ],
-        "answer": 2
-      }
-    ]
   }
-  }
+}
